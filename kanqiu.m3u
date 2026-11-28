@@ -1,16 +1,8 @@
 #EXTM3U
 #EXT-X-APP APTV
 #EXT-X-APTV-TYPE remote
-#EXTINF:-1 tvg-id="L27" tvg-name="西甲 皇马 vs 阿拉维斯 - 直播27" tvg-logo="https://cdn.sportnanoapi.com/football/team/5d83fbd4a22c445080c53e8ab832a889.png" group-title="西甲",西甲 皇马 vs 阿拉维斯 - 直播27
-https://hello.ooo0ooo.top/live/4565638.m3u8
-#EXTINF:-1 tvg-id="L213" tvg-name="西甲 皇马 vs 阿拉维斯 - 原声9" tvg-logo="https://cdn.sportnanoapi.com/football/team/5d83fbd4a22c445080c53e8ab832a889.png" group-title="西甲",西甲 皇马 vs 阿拉维斯 - 原声9
-https://pul-tenm.gkykp.com/live/hd-en-1-4565638.m3u8?txSecret=bc851aa4d81b9ff4b70cfeac990c9c32&txTime=6B0C9EF8
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/3f3a136c558e4aefa30f173ea58e8490.png" group-title="西甲",皇家马德里 1-2 阿拉维斯 [90'+] [M3U8]
-http://oklive.okzbtsbf.top/live/6aeca107fbc4c8ef094ac378.m3u8
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/3f3a136c558e4aefa30f173ea58e8490.png" group-title="西甲",皇家马德里 1-2 阿拉维斯 [90'+] [FLV]
-https://oklive.okzbtsbf.top/live/6aeca107fbc4c8ef094ac378.flv
 #EXTINF:-1 tvg-id="L208" tvg-name="NBA 魔术 vs 奇才 - 原声4" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png" group-title="NBA",NBA 魔术 vs 奇才 - 原声4
-https://pul-tenm.gkykp.com/live/hd-en-2-3931739.m3u8?txSecret=efdbd9e8e6c4f317832019b183300733&txTime=6B0C9EF8
+https://pul-tenm.gkykp.com/live/hd-en-2-3931739.m3u8?txSecret=d36c0ff5963583202bc7467738106a5d&txTime=6B0C9F70
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[06:00] 魔术 VS 奇才 (高清K)",[06:00] 魔术 VS 奇才 (高清K)
 https://hello.ooo0ooo.top/live/3931739.m3u8
 #EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/FvabFeKVjHyOyva-Bo51rrTrOGao" group-title="NBA",奇才 0-0 魔术 [第一节 12:00] [M3U8]
@@ -24,13 +16,19 @@ https://oklive.okzbtsbf.top/live/6aeca108fbc4c8ef094ac4c1.flv
 #EXTINF:-1 tvg-id="L6" tvg-name="美职业 费城联合 vs 新英格兰革命 - 直播6" tvg-logo="https://cdn.sportnanoapi.com/football/team/574f1ee560e8835e605176cac36a87db.png" group-title="美职业",美职业 费城联合 vs 新英格兰革命 - 直播6
 https://hello.ooo0ooo.top/live/4666439.m3u8
 #EXTINF:-1 tvg-id="L220" tvg-name="美职业 费城联合 vs 新英格兰革命 - 原声16" tvg-logo="https://cdn.sportnanoapi.com/football/team/574f1ee560e8835e605176cac36a87db.png" group-title="美职业",美职业 费城联合 vs 新英格兰革命 - 原声16
-https://pul-tenm.gkykp.com/live/sd-1-4666439.m3u8?txSecret=69a4f8cf114757c4641f5855784f29c1&txTime=6B0C9EF8
+https://pul-tenm.gkykp.com/live/hd-en-1-4666439.m3u8?txSecret=3aa63d121d67c9a8301de66d269d79db&txTime=6B0C9F70
 #EXTINF:-1 tvg-id="L1" tvg-name="NCAA 奥斯汀皮耶州立 vs 弗尔曼大学 - 直播1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/74521f97bf0d47c9b4548ba51533bda6.png" group-title="NCAA",NCAA 奥斯汀皮耶州立 vs 弗尔曼大学 - 直播1
 https://hello.ooo0ooo.top/live/3949693.m3u8
+#EXTINF:-1 tvg-id="L13" tvg-name="NCAA 德雷塞尔大学 vs 圣玛丽山大学 - 直播13" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/d7427f817a999ec7888d53f493566ba5.png" group-title="NCAA",NCAA 德雷塞尔大学 vs 圣玛丽山大学 - 直播13
+https://hello.ooo0ooo.top/live/3949704.m3u8
+#EXTINF:-1 tvg-id="L14" tvg-name="NCAA 田纳西理工大学 vs 东肯塔基大学 - 直播14" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/nd739fb8dca4947d629ae37dbd3f651fc.png" group-title="NCAA",NCAA 田纳西理工大学 vs 东肯塔基大学 - 直播14
+https://hello.ooo0ooo.top/live/3953035.m3u8
+#EXTINF:-1 tvg-id="L211" tvg-name="NCAA 田纳西理工大学 vs 东肯塔基大学 - 原声7" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/nd739fb8dca4947d629ae37dbd3f651fc.png" group-title="NCAA",NCAA 田纳西理工大学 vs 东肯塔基大学 - 原声7
+https://pul-tenm.gkykp.com/live/sd-2-3953035.m3u8?txSecret=6e46d7100879657ccc0dd1d2c11ec7ea&txTime=6B0C9F70
 #EXTINF:-1 tvg-id="L33" tvg-name="世女美预 墨西哥女足 vs 海地女足 - 直播33" tvg-logo="https://cdn.sportnanoapi.com/football/team/3653cce234494bfbd33e077f4a028f66.png" group-title="世女美预",世女美预 墨西哥女足 vs 海地女足 - 直播33
 https://hello.ooo0ooo.top/live/4549793.m3u8
 #EXTINF:-1 tvg-id="L224" tvg-name="世女美预 墨西哥女足 vs 海地女足 - 原声20" tvg-logo="https://cdn.sportnanoapi.com/football/team/3653cce234494bfbd33e077f4a028f66.png" group-title="世女美预",世女美预 墨西哥女足 vs 海地女足 - 原声20
-https://pul-tenm.gkykp.com/live/sd-1-4549793.m3u8?txSecret=d71f862d3db5f3aed4327d38a6d3afd3&txTime=6B0C9EF8
+https://pul-tenm.gkykp.com/live/sd-1-4549793.m3u8?txSecret=ba29d2e66584c88f788ba844e1207a38&txTime=6B0C9F70
 #EXTINF:-1 tvg-id="L53" tvg-name="保甲 弗拉察博特夫 vs 卢多格雷茨 - 直播53" tvg-logo="https://cdn.sportnanoapi.com/football/team/2160cff8b0067605adb4e2d1ff213f3d.png" group-title="保甲",保甲 弗拉察博特夫 vs 卢多格雷茨 - 直播53
 https://hello.ooo0ooo.top/live/4554155.m3u8
 #EXTINF:-1 tvg-id="L228" tvg-name="保甲 弗拉察博特夫 vs 卢多格雷茨 - 原声24" tvg-logo="https://cdn.sportnanoapi.com/football/team/2160cff8b0067605adb4e2d1ff213f3d.png" group-title="保甲",保甲 弗拉察博特夫 vs 卢多格雷茨 - 原声24
@@ -40,58 +38,54 @@ https://hello.ooo0ooo.top/live/4646975.m3u8
 #EXTINF:-1 tvg-id="L34" tvg-name="哥伦乙 奎迪奥 vs 卡利博卡青年 - 直播34" tvg-logo="https://cdn.sportnanoapi.com/football/team/aac05c0fbd8ec8adb8da8345d288bb07.png" group-title="哥伦乙",哥伦乙 奎迪奥 vs 卡利博卡青年 - 直播34
 https://hello.ooo0ooo.top/live/4671587.m3u8
 #EXTINF:-1 tvg-id="L229" tvg-name="哥伦乙 奎迪奥 vs 卡利博卡青年 - 原声25" tvg-logo="https://cdn.sportnanoapi.com/football/team/aac05c0fbd8ec8adb8da8345d288bb07.png" group-title="哥伦乙",哥伦乙 奎迪奥 vs 卡利博卡青年 - 原声25
-https://pul-tenm.gkykp.com/live/sd-1-4671587.m3u8?txSecret=e2ef5ed1c6a195a25807df52f32fa112&txTime=6B0C9EF8
+https://pul-tenm.gkykp.com/live/sd-1-4671587.m3u8?txSecret=6f3cdcee53633fd877fced3d275eb56f&txTime=6B0C9F70
 #EXTINF:-1 tvg-id="L3" tvg-name="智利甲 科其姆波 vs 利马切颜色 - 直播3" tvg-logo="https://cdn.sportnanoapi.com/football/team/e62f69a9de87796972eb59d19c27e59c.png" group-title="智利甲",智利甲 科其姆波 vs 利马切颜色 - 直播3
 https://hello.ooo0ooo.top/live/4476504.m3u8
 #EXTINF:-1 tvg-id="L205" tvg-name="智利甲 科其姆波 vs 利马切颜色 - 原声1" tvg-logo="https://cdn.sportnanoapi.com/football/team/e62f69a9de87796972eb59d19c27e59c.png" group-title="智利甲",智利甲 科其姆波 vs 利马切颜色 - 原声1
-https://pul-tenm.gkykp.com/live/sd-1-4476504.m3u8?txSecret=a0193a211780d08ef92425f56743dde5&txTime=6B0C9EF8
+https://pul-tenm.gkykp.com/live/sd-1-4476504.m3u8?txSecret=41f4a605721a7cf7d114dc9347605874&txTime=6B0C9F70
 #EXTINF:-1 tvg-id="L5" tvg-name="玻利甲 瓜比拉 vs 宾托大学生 - 直播5" tvg-logo="https://cdn.sportnanoapi.com/football/team/d390f3b4be2499face8eb4af0e73140e.png" group-title="玻利甲",玻利甲 瓜比拉 vs 宾托大学生 - 直播5
 https://hello.ooo0ooo.top/live/4661460.m3u8
 #EXTINF:-1 tvg-id="L206" tvg-name="玻利甲 瓜比拉 vs 宾托大学生 - 原声2" tvg-logo="https://cdn.sportnanoapi.com/football/team/d390f3b4be2499face8eb4af0e73140e.png" group-title="玻利甲",玻利甲 瓜比拉 vs 宾托大学生 - 原声2
-https://pul-tenm.gkykp.com/live/sd-1-4661460.m3u8?txSecret=c2edb52920e11a111f99e9a20c8ff563&txTime=6B0C9EF8
+https://pul-tenm.gkykp.com/live/sd-1-4661460.m3u8?txSecret=819652fe6d7c6380514a77c11ebf9dbb&txTime=6B0C9F70
 #EXTINF:-1 tvg-id="L30" tvg-name="自由杯 帕尔梅拉斯 vs 拉普拉塔大学生 - 直播30" tvg-logo="https://cdn.sportnanoapi.com/football/team/e6a85b64d28f448601e90857eb799140.png" group-title="自由杯",自由杯 帕尔梅拉斯 vs 拉普拉塔大学生 - 直播30
 https://hello.ooo0ooo.top/live/4661228.m3u8
 #EXTINF:-1 tvg-id="L223" tvg-name="自由杯 帕尔梅拉斯 vs 拉普拉塔大学生 - 原声19" tvg-logo="https://cdn.sportnanoapi.com/football/team/e6a85b64d28f448601e90857eb799140.png" group-title="自由杯",自由杯 帕尔梅拉斯 vs 拉普拉塔大学生 - 原声19
-https://pul-tenm.gkykp.com/live/sd-1-4661228.m3u8?txSecret=611c72580d5b2118d2810222e5b985d6&txTime=6B0C9EF8
+https://pul-tenm.gkykp.com/live/sd-1-4661228.m3u8?txSecret=35a7adc8c69b3872420a071136a8d290&txTime=6B0C9F70
 #EXTINF:-1 tvg-id="L31" tvg-name="葡超 吉马良斯 vs 阿马多拉之星 - 直播31" tvg-logo="https://cdn.sportnanoapi.com/football/team/ad97b71fe0d8df0e60f7c534fee24132.png" group-title="葡超",葡超 吉马良斯 vs 阿马多拉之星 - 直播31
 https://hello.ooo0ooo.top/live/4578257.m3u8
 #EXTINF:-1 tvg-id="L207" tvg-name="葡超 吉马良斯 vs 阿马多拉之星 - 原声3" tvg-logo="https://cdn.sportnanoapi.com/football/team/ad97b71fe0d8df0e60f7c534fee24132.png" group-title="葡超",葡超 吉马良斯 vs 阿马多拉之星 - 原声3
-https://pul-tenm.gkykp.com/live/sd-1-4578257.m3u8?txSecret=794c6291b5101ceb2b65ae100bca04d5&txTime=6B0C9EF8
-#EXTINF:-1 tvg-id="L29" tvg-name="西乙 巴拉多利德 vs 皇家社会B队 - 直播29" tvg-logo="https://cdn.sportnanoapi.com/football/team/fdf63461c00668597319a4f0db14dcee.png" group-title="西乙",西乙 巴拉多利德 vs 皇家社会B队 - 直播29
-https://hello.ooo0ooo.top/live/4567388.m3u8
-#EXTINF:-1 tvg-id="L218" tvg-name="西乙 巴拉多利德 vs 皇家社会B队 - 原声14" tvg-logo="https://cdn.sportnanoapi.com/football/team/fdf63461c00668597319a4f0db14dcee.png" group-title="西乙",西乙 巴拉多利德 vs 皇家社会B队 - 原声14
-https://pul-tenm.gkykp.com/live/sd-1-4567388.m3u8?txSecret=dd640831f2baae6a00dcb25a7bf93238&txTime=6B0C9EF8
+https://pul-tenm.gkykp.com/live/sd-1-4578257.m3u8?txSecret=021ddd3bfca2f8e5ea6b7ec5c4b9fc47&txTime=6B0C9F70
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="委内瑞拉乙级联赛-附加赛" tvg-name="[06:00] 拉腊体育 VS 巴基西梅托 SC (高清K)",[06:00] 拉腊体育 VS 巴基西梅托 SC (高清K)
 https://hello.ooo0ooo.top/live/4672030.m3u8
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="委内瑞拉乙级联赛-附加赛" tvg-name="[06:00] 拉腊体育 VS 巴基西梅托 SC (高清B)",[06:00] 拉腊体育 VS 巴基西梅托 SC (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4672030.m3u8?txSecret=466e6132c097fea4a9206c61cb19a9c6&txTime=6B0C9EF8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[05:00] 圣玛丽山大学 VS 德雷塞尔大学 (高清K)",[05:00] 圣玛丽山大学 VS 德雷塞尔大学 (高清K)
-https://hello.ooo0ooo.top/live/3949704.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NCAA" tvg-name="[05:00] 东肯塔基大学 VS 田纳西理工大学 (高清K)",[05:00] 东肯塔基大学 VS 田纳西理工大学 (高清K)
-https://hello.ooo0ooo.top/live/3953035.m3u8
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/682287c83649a418bb66287d8cf084e2.png" group-title="美职联",费城联合 0-0 新英格兰革命 [16'] [M3U8]
+https://pul-tenm.gkykp.com/live/sd-1-4672030.m3u8?txSecret=103a6fd6df2a89dfd6957fc40e4f7c42&txTime=6B0C9F70
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/682287c83649a418bb66287d8cf084e2.png" group-title="美职联",费城联合 0-0 新英格兰革命 [18'] [M3U8]
 http://oklive.okzbtsbf.top/live/6af04f3b8b0323bfec6edbd2.m3u8
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/682287c83649a418bb66287d8cf084e2.png" group-title="美职联",费城联合 0-0 新英格兰革命 [16'] [FLV]
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/682287c83649a418bb66287d8cf084e2.png" group-title="美职联",费城联合 0-0 新英格兰革命 [18'] [FLV]
 https://oklive.okzbtsbf.top/live/6af04f3b8b0323bfec6edbd2.flv
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/Fg7_-bcGK7lbKNuGyQZjSfgd9IpD.png" group-title="厄瓜甲",瓜亚基尔巴塞罗那 0-0 奥卡斯 [25'] [M3U8]
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/Fg7_-bcGK7lbKNuGyQZjSfgd9IpD.png" group-title="厄瓜甲",瓜亚基尔巴塞罗那 0-0 奥卡斯 [27'] [M3U8]
 http://oklive.okzbtsbf.top/live/6aeca108fbc4c8ef094ac4cc.m3u8
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/Fg7_-bcGK7lbKNuGyQZjSfgd9IpD.png" group-title="厄瓜甲",瓜亚基尔巴塞罗那 0-0 奥卡斯 [25'] [FLV]
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/Fg7_-bcGK7lbKNuGyQZjSfgd9IpD.png" group-title="厄瓜甲",瓜亚基尔巴塞罗那 0-0 奥卡斯 [27'] [FLV]
 https://oklive.okzbtsbf.top/live/6aeca108fbc4c8ef094ac4cc.flv
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/674ddb9d58a38edc0d15095dcec7fa1c.png" group-title="哥伦乙",奎迪奥 0-0 卡利博卡青年 [24'] [M3U8]
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/c4e4a4264232bb6dc9d2bc2f9359ac13.png" group-title="世女美预",墨西哥女足 1-0 海地女足 [21'] [M3U8]
+http://oklive.okzbtsbf.top/live/6aeb4f90eee29798ba84dfe2.m3u8
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/c4e4a4264232bb6dc9d2bc2f9359ac13.png" group-title="世女美预",墨西哥女足 1-0 海地女足 [21'] [FLV]
+https://oklive.okzbtsbf.top/live/6aeb4f90eee29798ba84dfe2.flv
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/674ddb9d58a38edc0d15095dcec7fa1c.png" group-title="哥伦乙",奎迪奥 0-0 卡利博卡青年 [26'] [M3U8]
 http://oklive.okzbtsbf.top/live/6b0350e714cfe5ec679e457e.m3u8
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/674ddb9d58a38edc0d15095dcec7fa1c.png" group-title="哥伦乙",奎迪奥 0-0 卡利博卡青年 [24'] [FLV]
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/674ddb9d58a38edc0d15095dcec7fa1c.png" group-title="哥伦乙",奎迪奥 0-0 卡利博卡青年 [26'] [FLV]
 https://oklive.okzbtsbf.top/live/6b0350e714cfe5ec679e457e.flv
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/5d75feb43ea08222def38c8aa43db089.png" group-title="玻利甲",瓜比拉 0-1 宾托大学生 [43'] [M3U8]
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/5d75feb43ea08222def38c8aa43db089.png" group-title="玻利甲",瓜比拉 0-1 宾托大学生 [45'] [M3U8]
 http://oklive.okzbtsbf.top/live/6aeb4f90eee29798ba84dfe4.m3u8
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/5d75feb43ea08222def38c8aa43db089.png" group-title="玻利甲",瓜比拉 0-1 宾托大学生 [43'] [FLV]
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/5d75feb43ea08222def38c8aa43db089.png" group-title="玻利甲",瓜比拉 0-1 宾托大学生 [45'] [FLV]
 https://oklive.okzbtsbf.top/live/6aeb4f90eee29798ba84dfe4.flv
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/FqlJq8i8YPYm9FbP9SVBdHHpj7ye.png" group-title="葡超",吉马良斯 1-1 阿马多拉之星 [58'] [M3U8]
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/FqlJq8i8YPYm9FbP9SVBdHHpj7ye.png" group-title="葡超",吉马良斯 1-1 阿马多拉之星 [60'] [M3U8]
 http://oklive.okzbtsbf.top/live/6aeb4f90eee29798ba84dfe1.m3u8
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/FqlJq8i8YPYm9FbP9SVBdHHpj7ye.png" group-title="葡超",吉马良斯 1-1 阿马多拉之星 [58'] [FLV]
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/FqlJq8i8YPYm9FbP9SVBdHHpj7ye.png" group-title="葡超",吉马良斯 1-1 阿马多拉之星 [60'] [FLV]
 https://oklive.okzbtsbf.top/live/6aeb4f90eee29798ba84dfe1.flv
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/59bd81b686fe94b57f0e3c3ff2a28c45.png" group-title="解放者杯",帕尔梅拉斯 1-0 拉普拉塔大学生 [90'] [M3U8]
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/59bd81b686fe94b57f0e3c3ff2a28c45.png" group-title="解放者杯",帕尔梅拉斯 1-0 拉普拉塔大学生 [90'+] [M3U8]
 http://oklive.okzbtsbf.top/live/6aeb4f90eee29798ba84dfe0.m3u8
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/59bd81b686fe94b57f0e3c3ff2a28c45.png" group-title="解放者杯",帕尔梅拉斯 1-0 拉普拉塔大学生 [90'] [FLV]
+#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/59bd81b686fe94b57f0e3c3ff2a28c45.png" group-title="解放者杯",帕尔梅拉斯 1-0 拉普拉塔大学生 [90'+] [FLV]
 https://oklive.okzbtsbf.top/live/6aeb4f90eee29798ba84dfe0.flv
 #EXTINF:-1 tvg-logo="https://img.okzhibo.live/upload/logos/b0c91838f80ff5c5c76fd509348e08faba413252.png" group-title="西乙",巴拉多利德 3-1 皇家社会B队 [90'+] [M3U8]
 http://oklive.okzbtsbf.top/live/6aeca107fbc4c8ef094ac381.m3u8
@@ -106,19 +100,19 @@ https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/401b7b3950018348301819
 #EXTINF:-1 tvg-id="R49393_0" tvg-name="11-29 02:30 意乙 巴勒莫 vs 贝内文托 (3-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/7254916ff6c50332b4e1b570068f2825.png" group-title="赛事回放",11-29 02:30 意乙 巴勒莫 vs 贝内文托 (3-0) - 高清回放1
 https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9e1453fd5001834830226346818/playlist_eof.m3u8?t=6b0b9371&us=5163f425f8&sign=d733c78fa3f1c611f43e3a6cfa46f0f1
 #EXTINF:-1 tvg-id="R49392_0" tvg-name="11-29 02:30 奥甲 奥地利卢斯特瑙 vs 维也纳快速 (2-3) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/12c180baf632b3936c187f6ceee5f2b0.png" group-title="赛事回放",11-29 02:30 奥甲 奥地利卢斯特瑙 vs 维也纳快速 (2-3) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9b7597955001834830226204259/playlist_eof.m3u8?t=6b0b9346&us=b8ca798217&sign=046e931243b6cbff7bc37469aad86df4
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9b7597955001834830226204259/playlist_eof.m3u8?t=6b0b9490&us=efb5fdd482&sign=50eb48b1cca2159bb8e78282c8ff3fcd
 #EXTINF:-1 tvg-id="R49391_0" tvg-name="11-29 02:15 以超 贝塔耶路撒冷 vs 耶路撒冷工人 (3-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/93f67693ee0e5e8eb5176ec83749f84d.png" group-title="赛事回放",11-29 02:15 以超 贝塔耶路撒冷 vs 耶路撒冷工人 (3-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4eaf84555001834830225230693/playlist_eof.m3u8?t=6b0b9371&us=5163f425f8&sign=5b017c12e86297df1fffa3e6ceeff815
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4eaf84555001834830225230693/playlist_eof.m3u8?t=6b0b94a8&us=2aeb04264d&sign=67690f24e281b9b3c7315a2db4c29f26
 #EXTINF:-1 tvg-id="R49740_0" tvg-name="11-29 02:00 世女美预 加拿大女足 vs 巴拿马女足 (4-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/60793316f1e5ece81cc09131046a162c.png" group-title="赛事回放",11-29 02:00 世女美预 加拿大女足 vs 巴拿马女足 (4-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c4ed2f3c5001834830223914819/playlist_eof.m3u8?t=6b0b9346&us=b8ca798217&sign=680c9be3130517435bb77d9afeb6b1eb
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c4ed2f3c5001834830223914819/playlist_eof.m3u8?t=6b0b9490&us=efb5fdd482&sign=510e28b2b1ce3acdee0f24310cb2b763
 #EXTINF:-1 tvg-id="R49390_0" tvg-name="11-29 02:00 希腊超 基菲萨 vs 卡拉马塔 (2-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/0bbce158fb187362aefb912cefc731c4.png" group-title="赛事回放",11-29 02:00 希腊超 基菲萨 vs 卡拉马塔 (2-2) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1ea3e8555001834830214610783/playlist_eof.m3u8?t=6b0b9316&us=4b6b56fc12&sign=1a91b0fe3fbff4948865b5647b4a31cb
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1ea3e8555001834830214610783/playlist_eof.m3u8?t=6b0b9469&us=cdbc777c8b&sign=ab1db6f137b25651c805008cda74391c
 #EXTINF:-1 tvg-id="R49389_0" tvg-name="11-29 02:00 葡超 维塞乌 vs 艾华卡 (1-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/bd659fbcfc82ac233cc8e329f35f2b50.png" group-title="赛事回放",11-29 02:00 葡超 维塞乌 vs 艾华卡 (1-2) - 高清回放1
 https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/69dffed65001834830178703061/playlist_eof.m3u8?t=6b0b9372&us=ed804a91d1&sign=f3c698cec31ed7e0e53403ec526d6ffe
 #EXTINF:-1 tvg-id="R49388_0" tvg-name="11-29 02:00 葡甲 葡萄牙体育B队 vs 阿马兰迪 (2-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/8026a197f68a4a36a0a91e2bbff14f78.png" group-title="赛事回放",11-29 02:00 葡甲 葡萄牙体育B队 vs 阿马兰迪 (2-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c4eb6cb05001834830223911144/playlist_eof.m3u8?t=6b0b9322&us=c1f34abfb9&sign=de2609bc0347fd3784d98955753e0bae
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c4eb6cb05001834830223911144/playlist_eof.m3u8?t=6b0b9469&us=cdbc777c8b&sign=7dba12d183ba883dd79cbb5e5db47a64
 #EXTINF:-1 tvg-id="R49387_0" tvg-name="11-29 02:00 葡甲 路西塔尼亚 vs 维泽拉 (2-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/d873ad0e2095fa640bc74c3492c80c6f.png" group-title="赛事回放",11-29 02:00 葡甲 路西塔尼亚 vs 维泽拉 (2-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fd31d78e5001834830224055322/playlist_eof.m3u8?t=6b0b9363&us=2f0d4d7791&sign=5b3e452e0037203e8e5a2d76b0145a08
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fd31d78e5001834830224055322/playlist_eof.m3u8?t=6b0b94a5&us=f1d268acb5&sign=4f790b5969aed45bb3686d86e2909b71
 #EXTINF:-1 tvg-id="R49386_0" tvg-name="11-29 02:00 罗甲 布加勒斯特星 vs FK米耶尔库雷亚丘克 (2-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/a413daa882f96b18ddb1f0e8c9dbfda7.png" group-title="赛事回放",11-29 02:00 罗甲 布加勒斯特星 vs FK米耶尔库雷亚丘克 (2-0) - 高清回放1
 https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/811e263f5001834830175679421/playlist_eof.m3u8?t=6b0b9432&us=6ed10cbafc&sign=eefbfd555139195fd1eb03d890698c28
 #EXTINF:-1 tvg-id="R49385_0" tvg-name="11-29 01:45 苏超 马瑟韦尔 vs 希伯尼安 (3-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/5cb7c1dd88e5c3358210c33b61bd6c5f.png" group-title="赛事回放",11-29 01:45 苏超 马瑟韦尔 vs 希伯尼安 (3-0) - 高清回放1
@@ -188,15 +182,17 @@ https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fc770b1650018348302172
 #EXTINF:-1 tvg-id="R49370_0" tvg-name="11-29 00:15 意乙 维琴察 vs 切塞纳 (1-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/af68158e991ab635b8735937e8d529f7.png" group-title="赛事回放",11-29 00:15 意乙 维琴察 vs 切塞纳 (1-1) - 高清回放1
 https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5f4cb53c5001834830185065257/playlist_eof.m3u8?t=6b0b93a0&us=bb9736f145&sign=9d7196d0492c19b0b1ea3f256e67364b
 #EXTINF:-1 tvg-id="R49345_0" tvg-name="11-29 00:15 法甲 昂热 vs 朗斯 (2-5) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/78e28dea2dc74d2c94116589d17a0363.png" group-title="赛事回放",11-29 00:15 法甲 昂热 vs 朗斯 (2-5) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2be1b8195001834830204381198/playlist_eof.m3u8?t=6b0b9340&us=0642ff4937&sign=e8502a9c1d4346fa7fddea4cf840a0aa
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2be1b8195001834830204381198/playlist_eof.m3u8?t=6b0b947e&us=e3f33715a1&sign=a1af1b2bf2ec5f91c98844d4fbef5968
 #EXTINF:-1 tvg-id="R49345_0" tvg-name="11-29 00:15 法甲 昂热 vs 朗斯 (2-5) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/football/team/78e28dea2dc74d2c94116589d17a0363.png" group-title="赛事回放",11-29 00:15 法甲 昂热 vs 朗斯 (2-5) - 超清中文1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/722981605001834830185890138/playlist_eof.m3u8?t=6b0b9340&us=0642ff4937&sign=4417eb94695bafe3197ced08ac1b01fa
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/722981605001834830185890138/playlist_eof.m3u8?t=6b0b947e&us=e3f33715a1&sign=1acd233f71fbaaa9eea416f718bad760
 #EXTINF:-1 tvg-id="R49345_0" tvg-name="11-29 00:15 法甲 昂热 vs 朗斯 (2-5) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/football/team/78e28dea2dc74d2c94116589d17a0363.png" group-title="赛事回放",11-29 00:15 法甲 昂热 vs 朗斯 (2-5) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/78709bf55001834830205323944/playlist_eof.m3u8?t=6b0b9340&us=0642ff4937&sign=c2c29703a0553ad2ccd88cfdf333c1e2
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/78709bf55001834830205323944/playlist_eof.m3u8?t=6b0b947e&us=e3f33715a1&sign=2e3c5c409380188ff536f670431ac5fa
 #EXTINF:-1 tvg-id="R49737_0" tvg-name="11-29 00:00 亚美超 诺亚FC vs BKMA (4-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/5ef6703cd46b664af49e25a398161d6a.png" group-title="赛事回放",11-29 00:00 亚美超 诺亚FC vs BKMA (4-0) - 高清回放1
 https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e3bab8d75001834830166711273/playlist_eof.m3u8?t=6b0b9436&us=0d95e74b08&sign=22904799ba72558f66a2e7957a44da29
 #EXTINF:-1 tvg-id="R49369_0" tvg-name="11-29 00:00 土甲 穆拉体育 vs 马丁1969体育 (3-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/999763a4266117929192ca5b348a2537.png" group-title="赛事回放",11-29 00:00 土甲 穆拉体育 vs 马丁1969体育 (3-0) - 高清回放1
 https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/de0b743b5001834830061019795/playlist_eof.m3u8?t=6b0b9375&us=d57bf77b16&sign=e682c7f82f00dd274768dd17bdf97e31
+#EXTINF:-1 tvg-id="R49368_0" tvg-name="11-29 00:00 土超 加济安泰普 vs 阿梅德体育 (1-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/1d590fbc66db477bb5cb14304cd00c84.png" group-title="赛事回放",11-29 00:00 土超 加济安泰普 vs 阿梅德体育 (1-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1eef7efc5001834830214656258/playlist_eof.m3u8?t=6b0b9388&us=a360a18cb0&sign=6dad1b276d7c132bf1cfc10a6c71db55
 #EXTINF:-1 tvg-id="R49367_0" tvg-name="11-29 00:00 奥甲 奥地利维也纳 vs 沃尔夫斯贝格 (4-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/f0efbe4997e2d984d419c3ea8b15ffbb.png" group-title="赛事回放",11-29 00:00 奥甲 奥地利维也纳 vs 沃尔夫斯贝格 (4-1) - 高清回放1
 https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fd3cf0615001834830163779092/playlist_eof.m3u8?t=6b0b9376&us=922e2fa707&sign=78a741191b55768b7dec3016c910ff2d
 #EXTINF:-1 tvg-id="R49366_0" tvg-name="11-29 00:00 以超 海法工人 vs 提比利亚伊旺尼 (1-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/c6f03c63a021892d8e0b1ef8b3bcfbbe.png" group-title="赛事回放",11-29 00:00 以超 海法工人 vs 提比利亚伊旺尼 (1-1) - 高清回放1
