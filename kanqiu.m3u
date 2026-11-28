@@ -1,6 +1,8 @@
 #EXTM3U
 #EXT-X-APP APTV
 #EXT-X-APTV-TYPE remote
+#EXTINF:-1 tvg-id="L221" tvg-name="世女美预 加拿大女足 vs 巴拿马女足 - 原声17" tvg-logo="https://cdn.sportnanoapi.com/football/team/60793316f1e5ece81cc09131046a162c.png" group-title="世女美预",世女美预 加拿大女足 vs 巴拿马女足 - 原声17
+https://pul-tenm.gkykp.com/live/sd-1-4549792.m3u8?txSecret=2eb11e0609e72f97de682482e44620e9&txTime=6B0C6730
 #EXTINF:-1 tvg-id="L41" tvg-name="以超 特拉维夫马卡比 vs 佩塔提克瓦工人 - 直播41" tvg-logo="https://cdn.sportnanoapi.com/football/team/a5b0ae972c3c595300e4eea67145a460.png" group-title="以超",以超 特拉维夫马卡比 vs 佩塔提克瓦工人 - 直播41
 https://hello.ooo0ooo.top/live/4556998.m3u8
 #EXTINF:-1 tvg-id="L237" tvg-name="以超 特拉维夫马卡比 vs 佩塔提克瓦工人 - 原声33" tvg-logo="https://cdn.sportnanoapi.com/football/team/a5b0ae972c3c595300e4eea67145a460.png" group-title="以超",以超 特拉维夫马卡比 vs 佩塔提克瓦工人 - 原声33
@@ -33,6 +35,8 @@ https://hello.ooo0ooo.top/live/4568079.m3u8
 https://pul-tenm.gkykp.com/live/sd-1-4568079.m3u8?txSecret=9430202bc37ae6639c1f6d4baf7dd831&txTime=6B0C6730
 #EXTINF:-1 tvg-id="L10" tvg-name="希腊超 基菲萨 vs 卡拉马塔 - 直播10" tvg-logo="https://cdn.sportnanoapi.com/football/team/0bbce158fb187362aefb912cefc731c4.png" group-title="希腊超",希腊超 基菲萨 vs 卡拉马塔 - 直播10
 https://hello.ooo0ooo.top/live/4590642.m3u8
+#EXTINF:-1 tvg-id="L220" tvg-name="希腊超 基菲萨 vs 卡拉马塔 - 原声16" tvg-logo="https://cdn.sportnanoapi.com/football/team/0bbce158fb187362aefb912cefc731c4.png" group-title="希腊超",希腊超 基菲萨 vs 卡拉马塔 - 原声16
+https://pul-tenm.gkykp.com/live/sd-1-4590642.m3u8?txSecret=85a44b8219da46ce05645caf002a6194&txTime=6B0C6730
 #EXTINF:-1 tvg-id="L19" tvg-name="德甲 斯图加特 vs 法兰克福 - 直播19" tvg-logo="https://cdn.sportnanoapi.com/football/team/58d10af2e12e4ed18ee9de02c0c4235e.png" group-title="德甲",德甲 斯图加特 vs 法兰克福 - 直播19
 https://hello.ooo0ooo.top/live/4566422.m3u8
 #EXTINF:-1 tvg-id="L207" tvg-name="德甲 斯图加特 vs 法兰克福 - 原声3" tvg-logo="https://cdn.sportnanoapi.com/football/team/58d10af2e12e4ed18ee9de02c0c4235e.png" group-title="德甲",德甲 斯图加特 vs 法兰克福 - 原声3
@@ -123,6 +127,8 @@ https://pul-tenm.gkykp.com/live/sd-1-4577951.m3u8?txSecret=521a477f7762bcd469be9
 https://hello.ooo0ooo.top/live/4577948.m3u8
 #EXTINF:-1 tvg-id="L206" tvg-name="葡甲 路西塔尼亚 vs 维泽拉 - 原声2" tvg-logo="https://cdn.sportnanoapi.com/football/team/d873ad0e2095fa640bc74c3492c80c6f.png" group-title="葡甲",葡甲 路西塔尼亚 vs 维泽拉 - 原声2
 https://pul-tenm.gkykp.com/live/sd-1-4577948.m3u8?txSecret=608f1c3db17305bf29748044df6f7ae6&txTime=6B0C6730
+#EXTINF:-1 tvg-id="L9" tvg-name="葡超 维塞乌 vs 艾华卡 - 直播9" tvg-logo="https://cdn.sportnanoapi.com/football/team/bd659fbcfc82ac233cc8e329f35f2b50.png" group-title="葡超",葡超 维塞乌 vs 艾华卡 - 直播9
+https://hello.ooo0ooo.top/live/4578249.m3u8
 #EXTINF:-1 tvg-id="L49" tvg-name="西乙 埃瓦尔 vs 布尔戈斯 - 直播49" tvg-logo="https://cdn.sportnanoapi.com/football/team/230be7f4f23de1cb08877a72cd08f619.png" group-title="西乙",西乙 埃瓦尔 vs 布尔戈斯 - 直播49
 https://hello.ooo0ooo.top/live/4567382.m3u8
 #EXTINF:-1 tvg-id="L240" tvg-name="西乙 埃瓦尔 vs 布尔戈斯 - 原声36" tvg-logo="https://cdn.sportnanoapi.com/football/team/230be7f4f23de1cb08877a72cd08f619.png" group-title="西乙",西乙 埃瓦尔 vs 布尔戈斯 - 原声36
