@@ -1,37 +1,61 @@
 #!/usr/bin/env python3
 """
-实时监听上游直播源变动，自动过滤广告、规范格式，并在本地服务器直接发布及同步至 GitHub。
+实时并发聚合全网 17 个体育直播源平台（咖啡、大米、88看球、豆包、JRKAN等），
+全自动去广告、去重、智能分类与排序，本地 Nginx 毫秒级发布并同步至 GitHub。
 纯 Python 3 标准库编写，无需安装任何第三方库（无需 pip install）。
-支持 Windows、macOS、Linux、腾讯云/阿里云 VPS、群晖 NAS、OpenWrt 及 Docker。
-
-核心特性:
-    1. 彻底去广告：自动过滤 tg频道、stymei、jsnzkpg、kwimgs、微信公众号、加群等引流频道。
-    2. 规范化格式：注入 #EXT-X-APP APTV 标准播放器头，保留原汁原味赛事命名与分组，回放靠后排布。
-    3. 本地即时发布：自动保存至 /opt/kanqiu.m3u 和 /opt/all.m3u，直接通过本机 Nginx 供播放器高速订阅。
-    4. 自动触发 GitHub：一旦有新球赛，1 秒内调用 GitHub API 启动云端工作流同步。
 """
 
 import argparse
+import concurrent.futures
 import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import sys
 import time
 import urllib.error
 import urllib.request
-from typing import List, Optional, Tuple
+from typing import Dict, List, Optional, Set, Tuple
 
-DEFAULT_SOURCE_URL = "https://jsnzkpg.de5.net/all.m3u"
 DEFAULT_REPO = "zhaijiadehuiye/asdu.m3u"
 DEFAULT_WORKFLOW = "update.yml"
 TOKEN_FILE = ".watcher_token"
 
+# 作者 17 大体育直播源全平台列表
+SOURCES: List[Tuple[str, str]] = [
+    ("咖啡体育", "https://jsnzkpg.de5.net/all.m3u"),
+    ("大米体育", "https://stymei.pages.dev/live.m3u"),
+    ("88看球", "https://stymei1.pages.dev/live.m3u"),
+    ("178体育", "https://stymei2.pages.dev/live.m3u"),
+    ("310体育", "https://stymei3.pages.dev/live.m3u"),
+    ("豆包体育", "https://stymei4.pages.dev/live.m3u"),
+    ("鲸鱼体育", "https://stymei5.pages.dev/live.m3u"),
+    ("看球通", "https://stymei6.pages.dev/live.m3u"),
+    ("球吧体育", "https://stymei7.pages.dev/live.m3u"),
+    ("松果体育", "https://stymei8.pages.dev/live.m3u"),
+    ("天天体育", "https://stymei9.pages.dev/live.m3u"),
+    ("一代体育", "https://stymei10.pages.dev/live.m3u"),
+    ("JRKAN体育", "https://stymei11.pages.dev/live.m3u"),
+    ("OK体育", "https://stymei12.pages.dev/live.m3u"),
+    ("说球帝", "https://stymei13.pages.dev/live.m3u"),
+    ("海星体育", "https://stymei14.pages.dev/live.m3u"),
+    ("U球体育", "https://stymei15.pages.dev/live.m3u"),
+]
+
+# 广告/引流关键词过滤词表（命中即整条删除）
 BLOCK_KEYWORDS = [
     "tg频道", "stymei", "jsnzkpg", "kwimgs.com", "官网",
     "免费", "公众号", "微信", "vx", "加群", "交流群", "qq群",
     "防失联", "公告", "通知", "网址", "发布页", "关注", "获取",
     "telegram", "t.me", "✈️", "☁️"
+]
+
+# 重点联赛置顶优先级（数字越小越靠前）
+TOP_LEAGUES_ORDER = [
+    "五大联赛", "英超", "西甲", "德甲", "意甲", "法甲",
+    "欧冠", "欧联", "亚冠", "中超", "国足", "世预赛", "世界杯",
+    "NBA", "CBA", "F1", "综合体育"
 ]
 
 
@@ -63,7 +87,6 @@ def resolve_token(arg_token: Optional[str] = None) -> str:
         print("\n" + "=" * 60)
         print("【配置提示】未检测到 GitHub Token。")
         print("请输入你的 GitHub Personal Access Token (PAT):")
-        print("（Token 仅保存在本地 .watcher_token 文件中，已加入 .gitignore，绝不会上传）")
         print("=" * 60)
         try:
             user_input = input("请输入 GitHub Token: ").strip()
@@ -105,65 +128,95 @@ def verify_token(token: str) -> Optional[str]:
         return None
 
 
-def fetch_upstream(url: str, timeout: int = 20) -> Tuple[Optional[bytes], Optional[str], Optional[int]]:
-    """获取上游 M3U 原始内容、MD5 哈希与字节长度"""
+def fetch_one_source(src: Tuple[str, str], timeout: int = 12) -> Tuple[str, str]:
+    """并发抓取单源内容"""
+    name, url = src
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "okhttp/4.12.0"})
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            data = resp.read()
-            if b"#EXTM3U" not in data:
-                return None, None, None
-            content_hash = hashlib.md5(data).hexdigest()
-            return data, content_hash, len(data)
-    except Exception as e:
-        print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] 访问上游源失败: {e}", file=sys.stderr)
-        return None, None, None
+            data = resp.read().decode("utf-8", errors="ignore")
+            if "#EXTM3U" in data:
+                return name, data
+    except Exception:
+        pass
+    return name, ""
 
 
-def clean_and_format_m3u(raw_bytes: bytes) -> str:
-    """过滤广告引流频道，注入 APTV 规范头部，赛事回放置后"""
-    raw_text = raw_bytes.decode("utf-8", errors="ignore")
-    lines = [line.strip() for line in raw_text.splitlines() if line.strip()]
+def fetch_all_sources(sources: List[Tuple[str, str]]) -> Tuple[List[Tuple[str, str]], str]:
+    """并发抓取所有 17 个源并计算联合 Hash"""
+    results: List[Tuple[str, str]] = []
+    hasher = hashlib.md5()
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=min(len(sources), 16)) as executor:
+        for name, text in executor.map(fetch_one_source, sources):
+            if text:
+                results.append((name, text))
+                hasher.update(name.encode("utf-8"))
+                hasher.update(hashlib.md5(text.encode("utf-8")).digest())
+
+    combined_hash = hasher.hexdigest()
+    return results, combined_hash
+
+
+def clean_and_aggregate_sources(fetched_data: List[Tuple[str, str]]) -> Tuple[str, int, int]:
+    """对所有抓取结果进行广告过滤、URL去重、赛事分类与重组"""
     header_lines = ["#EXTM3U", "#EXT-X-APP APTV", "#EXT-X-APTV-TYPE remote"]
-    live_blocks = []
-    replay_blocks = []
-    block = []
+    seen_urls: Set[str] = set()
+    live_blocks: List[Tuple[int, List[str]]] = []
+    replay_blocks: List[List[str]] = []
 
-    for line in lines:
-        if line.startswith("#EXTM3U"):
-            continue
-        if line.startswith("#EXT-X-SUB-URL") or line.startswith("#EXT-X-APP"):
-            continue
-        if line.startswith("#EXT-X-") and not block:
-            header_lines.append(line)
-            continue
+    for source_name, text in fetched_data:
+        lines = [line.strip() for line in text.splitlines() if line.strip()]
+        block: List[str] = []
 
-        block.append(line)
-        if not line.startswith("#"):
-            block_text = "\n".join(block)
-            block_lower = block_text.lower()
-            # 过滤广告与推广
-            if not any(kw.lower() in block_lower for kw in BLOCK_KEYWORDS):
-                extinf = next((l for l in block if l.startswith("#EXTINF")), "")
-                if 'group-title="赛事回放"' in extinf or "回放" in extinf or 'tvg-id="r' in extinf.lower():
-                    replay_blocks.append(block)
-                else:
-                    live_blocks.append(block)
-            block = []
+        for line in lines:
+            if line.startswith("#EXTM3U") or line.startswith("#EXT-X-"):
+                continue
 
-    all_blocks = live_blocks + replay_blocks
-    if len(all_blocks) < 5:
-        return ""
+            block.append(line)
+            if not line.startswith("#"):
+                stream_url = line.strip()
+                block_text = "\n".join(block)
+                block_lower = block_text.lower()
+
+                # 1. 过滤任何广告或引流
+                is_ad = any(kw.lower() in block_lower for kw in BLOCK_KEYWORDS)
+                # 2. 检查合法 URL 并全局去重
+                if not is_ad and stream_url.startswith("http") and stream_url not in seen_urls:
+                    seen_urls.add(stream_url)
+                    extinf = next((l for l in block if l.startswith("#EXTINF")), "")
+                    
+                    # 判断回放还是实时直播
+                    if 'group-title="赛事回放"' in extinf or "回放" in extinf or 'tvg-id="r' in extinf.lower():
+                        replay_blocks.append(block)
+                    else:
+                        # 计算排序优先级（核心联赛优先展示）
+                        priority = 99
+                        for idx, league in enumerate(TOP_LEAGUES_ORDER):
+                            if league.lower() in extinf.lower():
+                                priority = idx
+                                break
+                        live_blocks.append((priority, block))
+                block = []
+
+    if len(seen_urls) < 5:
+        return "", 0, 0
+
+    # 实时直播按核心联赛优先级排序
+    live_blocks.sort(key=lambda x: x[0])
 
     final_lines = header_lines[:]
-    for b in all_blocks:
+    for _, b in live_blocks:
+        final_lines.extend(b)
+    for b in replay_blocks:
         final_lines.extend(b)
 
-    return "\n".join(final_lines) + "\n"
+    final_content = "\n".join(final_lines) + "\n"
+    return final_content, len(live_blocks), len(replay_blocks)
 
 
 def save_local_m3u(content: str, target_paths: List[Path]) -> None:
-    """将清洗后的 M3U 安全写入本地发布路径"""
+    """写入本地 Nginx 静态目录"""
     for p in target_paths:
         try:
             p.parent.mkdir(parents=True, exist_ok=True)
@@ -201,8 +254,7 @@ def trigger_github_workflow(repo: str, workflow: str, token: str) -> bool:
 
 
 def main():
-    parser = argparse.ArgumentParser(description="监听上游直播源并自动触发 GitHub Actions 同步及本地发布")
-    parser.add_argument("--url", default=DEFAULT_SOURCE_URL, help="上游直播源 M3U 地址")
+    parser = argparse.ArgumentParser(description="监听并聚合全网 17 个体育源，过滤广告并在本地及云端发布")
     parser.add_argument("--repo", default=DEFAULT_REPO, help="GitHub 仓库 (owner/repo)")
     parser.add_argument("--workflow", default=DEFAULT_WORKFLOW, help="目标工作流文件名")
     parser.add_argument("--interval", type=int, default=60, help="轮询检测间隔（秒，默认 60）")
@@ -221,22 +273,21 @@ def main():
             print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] ⚠️ 提示: Token 认证未通过或暂无外网，服务将以本地发布模式运行。")
     else:
         if not args.once:
-            print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] ⚠️ 提示: 未配置 Token，将仅进行本地去广告清洗与发布，不向 GitHub 发送触发请求。")
+            print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] ⚠️ 提示: 未配置 Token，将仅进行本地去广告清洗与发布。")
 
     output_paths = [Path(p) for p in args.output]
-    print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] 开始监听上游直播源: {args.url}")
+    print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] 开始聚合监听 {len(SOURCES)} 个全平台体育直播源...")
     print(f"目标仓库: {args.repo} | 检查间隔: {args.interval}s | 本地发布目标: {[str(p) for p in output_paths]}")
 
     # 首次启动即刻拉取并清洗生成本地 M3U
-    data, last_hash, initial_len = fetch_upstream(args.url)
-    if data:
-        print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] 初始基准 Hash: {last_hash} ({initial_len} bytes)")
-        cleaned = clean_and_format_m3u(data)
+    fetched, last_hash = fetch_all_sources(SOURCES)
+    if fetched:
+        cleaned, live_cnt, replay_cnt = clean_and_aggregate_sources(fetched)
         if cleaned:
             save_local_m3u(cleaned, output_paths)
-            print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] ✓ 初始直播源已成功去广告并发布至本地 Nginx 目录！")
+            print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] ✓ 17平台全量聚合成功！共精选 {live_cnt + replay_cnt} 个无广告频道（实时直播 {live_cnt} 个，回放 {replay_cnt} 个）")
     else:
-        print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] 警告: 首次检测未拉取到内容，将在下个周期继续重试")
+        print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] 警告: 首次检测未拉取到内容，将在下个周期重试")
 
     if args.sync_now and token:
         print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] 正在执行启动立即同步测试...")
@@ -245,28 +296,29 @@ def main():
     if args.once:
         return 0
 
-    print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] 持续监听中 (按 Ctrl+C 退出)...")
+    print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] 持续高频监听中 (按 Ctrl+C 退出)...")
     while True:
         try:
             time.sleep(args.interval)
-            current_data, current_hash, current_len = fetch_upstream(args.url)
-            if not current_data or not current_hash:
+            fetched, current_hash = fetch_all_sources(SOURCES)
+            if not fetched:
                 continue
 
             if last_hash is None:
                 last_hash = current_hash
-                print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] 记录基准 Hash: {current_hash}")
+                print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] 记录联合基准 Hash: {current_hash}")
                 continue
 
             if current_hash != last_hash:
-                print(f"\n[{time.strftime('%Y-%m-%d %H:%M:%S')}] 🔔 检测到上游直播源更新！")
-                print(f"   原 Hash: {last_hash} -> 新 Hash: {current_hash} (大小: {current_len} bytes)")
+                print(f"\n[{time.strftime('%Y-%m-%d %H:%M:%S')}] 🔔 检测到 17 大体育源出现更新！")
+                print(f"   原 Hash: {last_hash} -> 新 Hash: {current_hash}")
                 last_hash = current_hash
 
                 # 1. 本地即时清洗并覆盖发布
-                cleaned = clean_and_format_m3u(current_data)
+                cleaned, live_cnt, replay_cnt = clean_and_aggregate_sources(fetched)
                 if cleaned:
                     save_local_m3u(cleaned, output_paths)
+                    print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] ✓ 本地 M3U 已极速更新，共 {live_cnt + replay_cnt} 个频道（实时直播 {live_cnt} 个）")
 
                 # 2. 调用 GitHub Actions 同步云端
                 if token:

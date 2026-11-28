@@ -27,14 +27,33 @@ jobs:
       - name: Fetch, clean and sync M3U
         run: |
           python3 - << 'EOF'
+          import concurrent.futures
           import re
           import urllib.request
           from pathlib import Path
 
-          SOURCE_URL = "https://jsnzkpg.de5.net/all.m3u"
           OUTPUT_FILE = "kanqiu.m3u"
 
-          # 广告/引流频道过滤词（命中即整条删除）
+          SOURCES = [
+              ("咖啡体育", "https://jsnzkpg.de5.net/all.m3u"),
+              ("大米体育", "https://stymei.pages.dev/live.m3u"),
+              ("88看球", "https://stymei1.pages.dev/live.m3u"),
+              ("178体育", "https://stymei2.pages.dev/live.m3u"),
+              ("310体育", "https://stymei3.pages.dev/live.m3u"),
+              ("豆包体育", "https://stymei4.pages.dev/live.m3u"),
+              ("鲸鱼体育", "https://stymei5.pages.dev/live.m3u"),
+              ("看球通", "https://stymei6.pages.dev/live.m3u"),
+              ("球吧体育", "https://stymei7.pages.dev/live.m3u"),
+              ("松果体育", "https://stymei8.pages.dev/live.m3u"),
+              ("天天体育", "https://stymei9.pages.dev/live.m3u"),
+              ("一代体育", "https://stymei10.pages.dev/live.m3u"),
+              ("JRKAN体育", "https://stymei11.pages.dev/live.m3u"),
+              ("OK体育", "https://stymei12.pages.dev/live.m3u"),
+              ("说球帝", "https://stymei13.pages.dev/live.m3u"),
+              ("海星体育", "https://stymei14.pages.dev/live.m3u"),
+              ("U球体育", "https://stymei15.pages.dev/live.m3u")
+          ]
+
           BLOCK_KEYWORDS = [
               "tg频道", "stymei", "jsnzkpg", "kwimgs.com", "官网",
               "免费", "公众号", "微信", "vx", "加群", "交流群", "qq群",
@@ -42,49 +61,69 @@ jobs:
               "telegram", "t.me", "✈️", "☁️"
           ]
 
-          req = urllib.request.Request(SOURCE_URL, headers={"User-Agent": "okhttp/4.12.0"})
-          with urllib.request.urlopen(req, timeout=25) as resp:
-              raw_text = resp.read().decode("utf-8", errors="ignore")
+          TOP_LEAGUES_ORDER = [
+              "五大联赛", "英超", "西甲", "德甲", "意甲", "法甲",
+              "欧冠", "欧联", "亚冠", "中超", "国足", "世预赛", "世界杯",
+              "NBA", "CBA", "F1", "综合体育"
+          ]
 
-          if "#EXTM3U" not in raw_text:
-              raise ValueError("上游返回异常，未检测到 #EXTM3U 头")
+          def fetch_one(src):
+              name, url = src
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent": "okhttp/4.12.0"})
+                  with urllib.request.urlopen(req, timeout=12) as resp:
+                      data = resp.read().decode('utf-8', errors='ignore')
+                      if "#EXTM3U" in data:
+                          return name, data
+              except Exception:
+                  pass
+              return name, ""
 
-          lines = [line.strip() for line in raw_text.splitlines() if line.strip()]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=16) as executor:
+              results = list(executor.map(fetch_one, SOURCES))
+
           header_lines = ["#EXTM3U", "#EXT-X-APP APTV", "#EXT-X-APTV-TYPE remote"]
+          seen_urls = set()
           live_blocks = []
           replay_blocks = []
-          block = []
 
-          for line in lines:
-              if line.startswith("#EXTM3U"):
+          for name, text in results:
+              if not text:
                   continue
-              # 过滤掉会暴露原订阅地址的标签及重复的 APTV 头
-              if line.startswith("#EXT-X-SUB-URL") or line.startswith("#EXT-X-APP"):
-                  continue
-              if line.startswith("#EXT-X-") and not block:
-                  header_lines.append(line)
-                  continue
+              lines = [l.strip() for l in text.splitlines() if l.strip()]
+              block = []
+              for line in lines:
+                  if line.startswith("#EXTM3U") or line.startswith("#EXT-X-"):
+                      continue
+                  block.append(line)
+                  if not line.startswith("#"):
+                      stream_url = line.strip()
+                      block_text = "\n".join(block)
+                      block_lower = block_text.lower()
 
-              block.append(line)
-              if not line.startswith("#"):
-                  block_text = "\n".join(block)
-                  block_lower = block_text.lower()
-                  # 过滤包含广告/引流关键词的频道条目
-                  if not any(kw.lower() in block_lower for kw in BLOCK_KEYWORDS):
-                      extinf = next((l for l in block if l.startswith("#EXTINF")), "")
-                      # 严格保留上游原始分组与命名，仅将赛事回放分类置于实时比赛之后
-                      if 'group-title="赛事回放"' in extinf or "回放" in extinf or 'tvg-id="r' in extinf.lower():
-                          replay_blocks.append(block)
-                      else:
-                          live_blocks.append(block)
-                  block = []
+                      is_ad = any(kw.lower() in block_lower for kw in BLOCK_KEYWORDS)
+                      if not is_ad and stream_url.startswith("http") and stream_url not in seen_urls:
+                          seen_urls.add(stream_url)
+                          extinf = next((l for l in block if l.startswith("#EXTINF")), "")
+                          if 'group-title="赛事回放"' in extinf or "回放" in extinf or 'tvg-id="r' in extinf.lower():
+                              replay_blocks.append(block)
+                          else:
+                              priority = 99
+                              for idx, league in enumerate(TOP_LEAGUES_ORDER):
+                                  if league.lower() in extinf.lower():
+                                      priority = idx
+                                      break
+                              live_blocks.append((priority, block))
+                      block = []
 
-          all_blocks = live_blocks + replay_blocks
-          if len(all_blocks) < 5:
-              raise ValueError(f"有效频道过少（{len(all_blocks)}条），放弃覆盖")
+          if len(seen_urls) < 10:
+              raise ValueError(f"有效频道过少（{len(seen_urls)}条），放弃覆盖以保护列表")
 
+          live_blocks.sort(key=lambda x: x[0])
           final_lines = header_lines[:]
-          for b in all_blocks:
+          for _, b in live_blocks:
+              final_lines.extend(b)
+          for b in replay_blocks:
               final_lines.extend(b)
 
           new_content = "\n".join(final_lines) + "\n"
@@ -92,10 +131,10 @@ jobs:
           old_content = output_path.read_text(encoding="utf-8") if output_path.exists() else ""
 
           if new_content == old_content:
-              print(f"列表内容与上游完全一致，无变化（共 {len(all_blocks)} 个频道，实时直播 {len(live_blocks)} 个，回放 {len(replay_blocks)} 个）")
+              print(f"列表内容与上游完全一致，无变化（共 {len(seen_urls)} 个频道，实时直播 {len(live_blocks)} 个，回放 {len(replay_blocks)} 个）")
           else:
               output_path.write_text(new_content, encoding="utf-8")
-              print(f"成功更新 {OUTPUT_FILE}，共保留 {len(all_blocks)} 个频道（实时直播 {len(live_blocks)} 个，赛事回放 {len(replay_blocks)} 个）")
+              print(f"成功更新 {OUTPUT_FILE}，共保留 {len(seen_urls)} 个频道（实时直播 {len(live_blocks)} 个，赛事回放 {len(replay_blocks)} 个）")
           EOF
 
       - name: Commit and push kanqiu.m3u
