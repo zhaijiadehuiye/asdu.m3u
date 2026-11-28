@@ -1,10 +1,6 @@
 #EXTM3U
 #EXT-X-APP APTV
 #EXT-X-APTV-TYPE remote
-#EXTINF:-1 tvg-id="L109" tvg-name="亚美超 诺亚FC vs BKMA - 直播109" tvg-logo="https://cdn.sportnanoapi.com/football/team/5ef6703cd46b664af49e25a398161d6a.png" group-title="亚美超",亚美超 诺亚FC vs BKMA - 直播109
-https://hello.ooo0ooo.top/live/4578963.m3u8
-#EXTINF:-1 tvg-id="L263" tvg-name="亚美超 诺亚FC vs BKMA - 原声59" tvg-logo="https://cdn.sportnanoapi.com/football/team/5ef6703cd46b664af49e25a398161d6a.png" group-title="亚美超",亚美超 诺亚FC vs BKMA - 原声59
-https://pul-tenm.gkykp.com/live/sd-1-4578963.m3u8?txSecret=39236dd497b14f1656113e5e15117c99&txTime=6B0C66B8
 #EXTINF:-1 tvg-id="L41" tvg-name="以超 特拉维夫马卡比 vs 佩塔提克瓦工人 - 直播41" tvg-logo="https://cdn.sportnanoapi.com/football/team/a5b0ae972c3c595300e4eea67145a460.png" group-title="以超",以超 特拉维夫马卡比 vs 佩塔提克瓦工人 - 直播41
 https://hello.ooo0ooo.top/live/4556998.m3u8
 #EXTINF:-1 tvg-id="L237" tvg-name="以超 特拉维夫马卡比 vs 佩塔提克瓦工人 - 原声33" tvg-logo="https://cdn.sportnanoapi.com/football/team/a5b0ae972c3c595300e4eea67145a460.png" group-title="以超",以超 特拉维夫马卡比 vs 佩塔提克瓦工人 - 原声33
@@ -27,14 +23,6 @@ https://hello.ooo0ooo.top/live/4646977.m3u8
 https://pul-tenm.gkykp.com/live/sd-1-4646977.m3u8?txSecret=54c2d539a12c3ffdd84a83f011c239ce&txTime=6B0C60A0
 #EXTINF:-1 tvg-id="L91" tvg-name="国际友谊 法罗群岛女足 vs 爱沙尼亚女足 - 直播91" tvg-logo="https://cdn.sportnanoapi.com/football/team/90c34175923a36ab7a5de4b981c1972f.png" group-title="国际友谊",国际友谊 法罗群岛女足 vs 爱沙尼亚女足 - 直播91
 https://hello.ooo0ooo.top/live/4672509.m3u8
-#EXTINF:-1 tvg-id="L32" tvg-name="土甲 穆拉体育 vs 马丁1969体育 - 直播32" tvg-logo="https://cdn.sportnanoapi.com/football/team/999763a4266117929192ca5b348a2537.png" group-title="土甲",土甲 穆拉体育 vs 马丁1969体育 - 直播32
-https://hello.ooo0ooo.top/live/4583640.m3u8
-#EXTINF:-1 tvg-id="L233" tvg-name="土甲 穆拉体育 vs 马丁1969体育 - 原声29" tvg-logo="https://cdn.sportnanoapi.com/football/team/999763a4266117929192ca5b348a2537.png" group-title="土甲",土甲 穆拉体育 vs 马丁1969体育 - 原声29
-https://pul-tenm.gkykp.com/live/sd-1-4583640.m3u8?txSecret=c00527b9f6cd8e0934416cb0b42fba4c&txTime=6B0C66B8
-#EXTINF:-1 tvg-id="L31" tvg-name="土超 加济安泰普 vs 阿梅德体育 - 直播31" tvg-logo="https://cdn.sportnanoapi.com/football/team/1d590fbc66db477bb5cb14304cd00c84.png" group-title="土超",土超 加济安泰普 vs 阿梅德体育 - 直播31
-https://hello.ooo0ooo.top/live/4581382.m3u8
-#EXTINF:-1 tvg-id="L225" tvg-name="土超 加济安泰普 vs 阿梅德体育 - 原声21" tvg-logo="https://cdn.sportnanoapi.com/football/team/1d590fbc66db477bb5cb14304cd00c84.png" group-title="土超",土超 加济安泰普 vs 阿梅德体育 - 原声21
-https://pul-tenm.gkykp.com/live/sd-1-4581382.m3u8?txSecret=b5038852c647bb97b1626e25fefd6502&txTime=6B0C66B8
 #EXTINF:-1 tvg-id="L47" tvg-name="塞尔超 贝尔格莱德游击 vs 尼什拉德尼基 - 直播47" tvg-logo="https://cdn.sportnanoapi.com/football/team/f2cc8904afb100d60dfe9266b3ded7cf.png" group-title="塞尔超",塞尔超 贝尔格莱德游击 vs 尼什拉德尼基 - 直播47
 https://hello.ooo0ooo.top/live/4554677.m3u8
 #EXTINF:-1 tvg-id="L239" tvg-name="塞尔超 贝尔格莱德游击 vs 尼什拉德尼基 - 原声35" tvg-logo="https://cdn.sportnanoapi.com/football/team/f2cc8904afb100d60dfe9266b3ded7cf.png" group-title="塞尔超",塞尔超 贝尔格莱德游击 vs 尼什拉德尼基 - 原声35
