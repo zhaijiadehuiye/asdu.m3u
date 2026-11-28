@@ -56,9 +56,12 @@ jobs:
 
           BLOCK_KEYWORDS = [
               "tg频道", "stymei", "jsnzkpg", "kwimgs.com", "官网",
-              "免费", "公众号", "微信", "vx", "加群", "交流群", "qq群",
-              "防失联", "公告", "通知", "网址", "发布页", "关注", "获取",
-              "telegram", "t.me", "✈️", "☁️"
+              "公众号", "微信", "vx", "加群", "微信群", "交流群", "qq群", "球迷群", "粉丝群", "入群", "进群", "电报群", "tg群", "群聊",
+              "防失联", "公告", "通知", "网址", "发布页", "获取", "永久免费", "永久地址",
+              "telegram", "t.me", "✈️", "☁️",
+              "客服", "代理", "加盟", "商务", "打赏", "赞助",
+              "收费", "买球", "下注", "盘口", "赌球", "赌博", "波胆", "开户", "注册送", "充值",
+              "偷盗", "盗用", "严禁", "违者必究", "请勿相信"
           ]
 
           TOP_LEAGUES_ORDER = [
@@ -66,6 +69,21 @@ jobs:
               "欧冠", "欧联", "亚冠", "中超", "国足", "世预赛", "世界杯",
               "NBA", "CBA", "F1", "综合体育"
           ]
+
+          def is_official_stream(extinf: str) -> bool:
+              title = extinf.split(",", 1)[-1].strip() if "," in extinf else extinf
+              if 'group-title="赛事回放"' in extinf or "回放" in extinf or 'tvg-id="r' in extinf.lower() or "回放" in title:
+                  return True
+              title_lower = title.lower()
+              if " - " in title:
+                  suffix = title.rsplit(" - ", 1)[-1].strip()
+                  if re.search(r"^(中文解说|原声|现场原声|英文原声|直播|高清|标清|超清)\d*$", suffix):
+                      return True
+                  return False
+              official_tags = ["[m3u8]", "[flv]", "[中]", "高清", "标清", "超清", "线路", "中文解说", "原声", "直播"]
+              if any(tag in title_lower for tag in official_tags):
+                  return True
+              return False
 
           def fetch_one(src):
               name, url = src
@@ -102,9 +120,11 @@ jobs:
                       block_lower = block_text.lower()
 
                       is_ad = any(kw.lower() in block_lower for kw in BLOCK_KEYWORDS)
-                      if not is_ad and stream_url.startswith("http") and stream_url not in seen_urls:
+                      extinf = next((l for l in block if l.startswith("#EXTINF")), "")
+                      is_official = is_official_stream(extinf)
+
+                      if not is_ad and is_official and stream_url.startswith("http") and stream_url not in seen_urls:
                           seen_urls.add(stream_url)
-                          extinf = next((l for l in block if l.startswith("#EXTINF")), "")
                           if 'group-title="赛事回放"' in extinf or "回放" in extinf or 'tvg-id="r' in extinf.lower():
                               replay_blocks.append(block)
                           else:

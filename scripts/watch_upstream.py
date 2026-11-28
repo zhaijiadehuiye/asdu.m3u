@@ -46,9 +46,12 @@ SOURCES: List[Tuple[str, str]] = [
 # 广告/引流关键词过滤词表（命中即整条删除）
 BLOCK_KEYWORDS = [
     "tg频道", "stymei", "jsnzkpg", "kwimgs.com", "官网",
-    "免费", "公众号", "微信", "vx", "加群", "交流群", "qq群",
-    "防失联", "公告", "通知", "网址", "发布页", "关注", "获取",
-    "telegram", "t.me", "✈️", "☁️"
+    "公众号", "微信", "vx", "加群", "微信群", "交流群", "qq群", "球迷群", "粉丝群", "入群", "进群", "电报群", "tg群", "群聊",
+    "防失联", "公告", "通知", "网址", "发布页", "获取", "永久免费", "永久地址",
+    "telegram", "t.me", "✈️", "☁️",
+    "客服", "代理", "加盟", "商务", "打赏", "赞助",
+    "收费", "买球", "下注", "盘口", "赌球", "赌博", "波胆", "开户", "注册送", "充值",
+    "偷盗", "盗用", "严禁", "违者必究", "请勿相信"
 ]
 
 # 重点联赛置顶优先级（数字越小越靠前）
@@ -158,6 +161,32 @@ def fetch_all_sources(sources: List[Tuple[str, str]]) -> Tuple[List[Tuple[str, s
     return results, combined_hash
 
 
+def is_official_stream(extinf: str) -> bool:
+    """过滤买球主播，严格只保留官方解说、原声、纯直播与无广告标签"""
+    title = extinf.split(",", 1)[-1].strip() if "," in extinf else extinf
+
+    # 1. 赛事回放全部保留（均为官方录播/集锦）
+    if 'group-title="赛事回放"' in extinf or "回放" in extinf or 'tvg-id="r' in extinf.lower() or "回放" in title:
+        return True
+
+    title_lower = title.lower()
+
+    # 2. 如果包含短横线分割（如 "西甲 埃尔切 vs 马竞 - 中文解说29"）
+    if " - " in title:
+        suffix = title.rsplit(" - ", 1)[-1].strip()
+        # 官方后缀必须严格匹配官方解说/信号特征，不能是主播人名（如 "老徐说球"、"安安"、"二狗聊球"）
+        if re.search(r"^(中文解说|原声|现场原声|英文原声|直播|高清|标清|超清)\d*$", suffix):
+            return True
+        return False
+
+    # 3. 如果不包含短横线分割，必须带有无广告官方直播特征标签（如 [M3U8]、[FLV]、[中]、(高清B)、(线路Q1) 等）
+    official_tags = ["[m3u8]", "[flv]", "[中]", "高清", "标清", "超清", "线路", "中文解说", "原声", "直播"]
+    if any(tag in title_lower for tag in official_tags):
+        return True
+
+    return False
+
+
 def clean_and_aggregate_sources(fetched_data: List[Tuple[str, str]]) -> Tuple[str, int, int]:
     """对所有抓取结果进行广告过滤、URL去重、赛事分类与重组"""
     header_lines = ["#EXTM3U", "#EXT-X-APP APTV", "#EXT-X-APTV-TYPE remote"]
@@ -181,10 +210,12 @@ def clean_and_aggregate_sources(fetched_data: List[Tuple[str, str]]) -> Tuple[st
 
                 # 1. 过滤任何广告或引流
                 is_ad = any(kw.lower() in block_lower for kw in BLOCK_KEYWORDS)
-                # 2. 检查合法 URL 并全局去重
-                if not is_ad and stream_url.startswith("http") and stream_url not in seen_urls:
+                extinf = next((l for l in block if l.startswith("#EXTINF")), "")
+                is_official = is_official_stream(extinf)
+
+                # 2. 检查合法 URL、官方源，并全局去重
+                if not is_ad and is_official and stream_url.startswith("http") and stream_url not in seen_urls:
                     seen_urls.add(stream_url)
-                    extinf = next((l for l in block if l.startswith("#EXTINF")), "")
                     
                     # 判断回放还是实时直播
                     if 'group-title="赛事回放"' in extinf or "回放" in extinf or 'tvg-id="r' in extinf.lower():
