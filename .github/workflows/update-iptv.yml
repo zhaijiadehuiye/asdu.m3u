@@ -1,0 +1,42 @@
+name: Auto Update IPTV 5-Source Aggregation
+
+on:
+  schedule:
+    # 每天 UTC 时间 20:00 (北京时间凌晨 04:00) 自动同步
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  aggregate-iptv:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run IPTV Aggregator
+        run: |
+          python3 iptv-aggregate/aggregate.py --output-dir ./
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add live.m3u live_lite.m3u live_named.m3u
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto-update aggregated IPTV playlists (live.m3u, live_lite.m3u, live_named.m3u)"
+            for i in {1..5}; do
+              git pull --rebase origin main && git push origin main && break || sleep 2
+            done
+          else
+            echo "直播源无变化，跳过提交"
+          fi
