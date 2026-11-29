@@ -1952,11 +1952,11 @@ http://[2409:8087:5e00:24::2d]:6610/000000001000/1/3000000001000028638/index.m3u
 #EXTINF:-1 tvg-name="四海垂钓" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/四海垂钓.png" group-title="体育频道",四海垂钓
 http://121.19.134.163:808/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="土甲 克斯欧仁古库 vs 开塞利体育 - 原声47" tvg-logo="https://cdn.sportnanoapi.com/football/team/8c04d7e93c287878ef0ddc9f8d214491.png" group-title="体育频道",土甲 克斯欧仁古库 vs 开塞利体育 - 原声47
-https://pul-tenm.gkykp.com/live/sd-1-4583639.m3u8?txSecret=b135b36659f51dc3426f42591a2a7118&txTime=6B0DB298
+https://pul-tenm.gkykp.com/live/sd-1-4583639.m3u8?txSecret=6cd9ad1ed3b0ca505b134ad35bdf2bfb&txTime=6B0DB311
 #EXTINF:-1 tvg-name="土甲 克斯欧仁古库 vs 开塞利体育 - 直播35" tvg-logo="https://cdn.sportnanoapi.com/football/team/8c04d7e93c287878ef0ddc9f8d214491.png" group-title="体育频道",土甲 克斯欧仁古库 vs 开塞利体育 - 直播35
 https://hello.ooo0ooo.top/live/4583639.m3u8
 #EXTINF:-1 tvg-name="土超 费内巴切 vs 埃尔祖鲁姆体育 - 原声46" tvg-logo="https://cdn.sportnanoapi.com/football/team/dff00f1fd4a7dd2feac000b462416867.png" group-title="体育频道",土超 费内巴切 vs 埃尔祖鲁姆体育 - 原声46
-https://pul-tenm.gkykp.com/live/sd-1-4581381.m3u8?txSecret=8948b401adedd09d9748af052d039367&txTime=6B0DB298
+https://pul-tenm.gkykp.com/live/sd-1-4581381.m3u8?txSecret=ae0dba5106cc239aaf7288ddace658d7&txTime=6B0DB311
 #EXTINF:-1 tvg-name="土超 费内巴切 vs 埃尔祖鲁姆体育 - 直播34" tvg-logo="https://cdn.sportnanoapi.com/football/team/dff00f1fd4a7dd2feac000b462416867.png" group-title="体育频道",土超 费内巴切 vs 埃尔祖鲁姆体育 - 直播34
 https://hello.ooo0ooo.top/live/4581381.m3u8
 #EXTINF:-1 tvg-name="天津体育" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A9%E6%B4%A5%E4%BD%93%E8%82%B2.png" group-title="体育频道",天津体育
@@ -2513,6 +2513,8 @@ https://huyazhibo.de5.net/?id=11352909
 https://huyazhibo.de5.net/?id=11602043
 #EXTINF:-1 tvg-name="徐州文艺影视" tvg-logo="https://epg.112114.xyz/logo/%E5%BE%90%E5%B7%9E%E6%96%87%E8%89%BA%E5%BD%B1%E8%A7%86.png" group-title="影视轮播",徐州文艺影视
 http://stream3.huaihai.tv/xz3t/sd/live.m3u8
+#EXTINF:-1 tvg-name="思思爱自由 - 7080后的最爱经典" tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_e2a02eb22f552701372dca6ae7363280.jpeg?from=3067671334" group-title="影视轮播",思思爱自由 - 7080后的最爱经典
+http://pull-hls-t11.douyincdn.com/thirdgame/stream-696981994484794171.m3u8?expire=1796578422&sign=4bf89338a229eba4c845ea31ddf7eef4&exp_hrchy=c1&major_anchor_level=common&arch_hrchy=c1&t_id=037-2026113001334264DBF8F3C156672ADA3A-RpUAEU
 #EXTINF:-1 tvg-name="怪兽片系列" tvg-logo="https://epg.112114.xyz/logo/%E6%80%AA%E5%85%BD%E7%89%87%E7%B3%BB%E5%88%97.png" group-title="影视轮播",怪兽片系列
 https://huyazhibo.de5.net/?id=29982674
 #EXTINF:-1 tvg-name="恐怖片系列" tvg-logo="https://epg.112114.xyz/logo/%E6%81%90%E6%80%96%E7%89%87%E7%B3%BB%E5%88%97.png" group-title="影视轮播",恐怖片系列
