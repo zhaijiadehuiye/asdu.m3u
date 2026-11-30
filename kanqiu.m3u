@@ -3,10 +3,8 @@
 #EXT-X-APTV-TYPE remote
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印班超" tvg-name="[13:35] 皇家班加罗尔 VS 星联队 (高清K)",[13:35] 皇家班加罗尔 VS 星联队 (高清K)
 https://hello.ooo0ooo.top/live/4672222.m3u8
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/Fk8sgK35XOG0uBS7TjBoNfRs3MW5.png" group-title="日篮甲",冈山三环 72-63 名古屋战鹰 [第四节 00:07] [M3U8]
-http://oklive.okzbtsbf.top/live/6aec99fb008ae97ac2db758e.m3u8
-#EXTINF:-1 tvg-logo="https://env-00jxh1c541d5.normal.cloudstatic.cn/logo/league/Fk8sgK35XOG0uBS7TjBoNfRs3MW5.png" group-title="日篮甲",冈山三环 72-63 名古屋战鹰 [第四节 00:07] [FLV]
-https://oklive.okzbtsbf.top/live/6aec99fb008ae97ac2db758e.flv
+#EXTINF:-1 group-title="系统提示",暂无直播
+http://127.0.0.1/null.m3u8
 #EXTINF:-1 tvg-id="4661-1" tvg-name="NBA | 2026年11月30日 森林狼 vs 国王 赛事回放 | 10:00 | 98-116 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32264-76c89de3da2f4a608dd7e160df018139.jpg" group-title="赛事回放",NBA | 2026年11月30日 森林狼 vs 国王 赛事回放 | 10:00 | 98-116 - 标清回放
 https://www.rtmpcdn.com/vodplay/32264/ba9448e05001834830288046654.m3u8
 #EXTINF:-1 tvg-id="4661-2" tvg-name="NBA | 2026年11月30日 森林狼 vs 国王 赛事回放 | 10:00 | 98-116 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32264-4baae6f2585640339ca49e32f1110709.jpg" group-title="赛事回放",NBA | 2026年11月30日 森林狼 vs 国王 赛事回放 | 10:00 | 98-116 - 中文高清回放
@@ -304,10 +302,10 @@ https://www.rtmpcdn.com/vodplay/1934791/ea4f503c5001834830197281164.m3u8
 #EXTINF:-1 tvg-id="4341-3" tvg-name="英超 | 2026年11月28日 曼联 vs 布伦特福德 赛事回放 | 23:00 | 0-4 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934791-f303e082364347c09c4006c715194f87.jpg" group-title="赛事回放",英超 | 2026年11月28日 曼联 vs 布伦特福德 赛事回放 | 23:00 | 0-4 - 英文高清回放
 https://www.rtmpcdn.com/vodplay/1934791/f6b97eab5001834830051254230.m3u8
 #EXTINF:-1 tvg-id="778899" tvg-name="魔术 vs 76人 - 苏菲" tvg-logo="https://file.r8b3j.com/sport/team_logos/202611301004186b0cd9a20a47d.png" group-title="NBA 魔术VS76人回放",魔术 vs 76人 - 苏菲
-https://tv-ttk-pull.7vuaq.com/live/01tiyu_stream_778899_396.m3u8?txSecret=c5dca4a5c009e701d93d18ad5018487e&txTime=6B0D39F4
+https://tv-ttk-pull.7vuaq.com/live/01tiyu_stream_778899_396.m3u8?txSecret=d6cce7c0602744585ffa080fb6e96ced&txTime=6B0D3A55
 #EXTINF:-1 tvg-id="996633" tvg-name="火箭 vs 76人 - 红豆吖" tvg-logo="https://file.r8b3j.com/sport/team_logos/202611301159376b0cf4a9c02fe.png" group-title="NBA回放",火箭 vs 76人 - 红豆吖
-https://tv-ttk-pull.7vuaq.com/live/01tiyu_stream_996633_41.m3u8?txSecret=5cf4be00e5d0de2b1bb1eb6498c26ec9&txTime=6B0D39F4
+https://tv-ttk-pull.7vuaq.com/live/01tiyu_stream_996633_41.m3u8?txSecret=182eda91109527a963c80a917fc1ad74&txTime=6B0D3A55
 #EXTINF:-1 tvg-id="666665" tvg-name="火箭 vs 76 人 - 小骚包" tvg-logo="https://file.r8b3j.com/sport/team_logos/202611301317206b0d06e0ad1ee.png" group-title="NBA回放",火箭 vs 76 人 - 小骚包
-https://tv-ttk-pull.7vuaq.com/live/01tiyu_stream_666665_27.m3u8?txSecret=84d80f9c114e339dde5c237d87e80b69&txTime=6B0D39F4
+https://tv-ttk-pull.7vuaq.com/live/01tiyu_stream_666665_27.m3u8?txSecret=1a970b69fdc68260f92bffdabc072ed1&txTime=6B0D3A55
 #EXTINF:-1 tvg-id="112112" tvg-name="添加主播 vs 私信+112112 - 球球宝贝" tvg-logo="https://file.r8b3j.com/sport/team_logos/202611300854066b0cc92ec60df.png" group-title="球球直播回放",添加主播 vs 私信+112112 - 球球宝贝
-https://tv-ttk-pull.7vuaq.com/live/01tiyu_stream_112112_55.m3u8?txSecret=d3796c4a485e4b73f68b27ee8cce703f&txTime=6B0D39F4
+https://tv-ttk-pull.7vuaq.com/live/01tiyu_stream_112112_55.m3u8?txSecret=23c9f5378d7551da1cf500bf1855459e&txTime=6B0D3A55
