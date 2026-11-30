@@ -1,0 +1,449 @@
+#EXTM3U
+#EXT-X-APP APTV
+#EXT-X-APTV-TYPE remote
+#EXTINF:-1 tvg-id="L2" tvg-name="印班超 皇家班加罗尔 vs 星联队 - 直播2" tvg-logo="https://cdn.sportnanoapi.com/football/team/4b6b4944af08355d5375a8d95e6a8395.png" group-title="印班超",印班超 皇家班加罗尔 vs 星联队 - 直播2
+https://hello.ooo0ooo.top/live/4672222.m3u8
+#EXTINF:-1 group-title="系统提示",暂无直播
+http://127.0.0.1/null.m3u8
+#EXTINF:-1 tvg-id="R49652_0" tvg-name="11-30 11:00 墨西超 蓝十字 vs 莱昂 (2-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/2addd50487c8f61276d5fff8714f6a5c.png" group-title="赛事回放",11-30 11:00 墨西超 蓝十字 vs 莱昂 (2-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/361368a05001834830347295625/playlist_eof.m3u8?t=6b0d57b1&us=798c9b2b77&sign=bc61d1febc231ddae04c82404b387620
+#EXTINF:-1 tvg-id="R49754_0" tvg-name="11-30 10:00 NBA 国王 vs 森林狼 (98-116) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="赛事回放",11-30 10:00 NBA 国王 vs 森林狼 (98-116) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ba9448e05001834830288046654/playlist_eof.m3u8?t=6b0d5780&us=a2cf76244b&sign=c1cd57730df16682a978bc57354c5ec3
+#EXTINF:-1 tvg-id="R49754_0" tvg-name="11-30 10:00 NBA 国王 vs 森林狼 (98-116) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="赛事回放",11-30 10:00 NBA 国王 vs 森林狼 (98-116) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0dd66a8b5001834830343799487/playlist_eof.m3u8?t=6b0d5780&us=a2cf76244b&sign=d4f048f97ce60be63fcf13faaf29c056
+#EXTINF:-1 tvg-id="R49754_0" tvg-name="11-30 10:00 NBA 国王 vs 森林狼 (98-116) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="赛事回放",11-30 10:00 NBA 国王 vs 森林狼 (98-116) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5586f79b5001834830378850601/playlist_eof.m3u8?t=6b0d5780&us=a2cf76244b&sign=9a2eab4b2bf31b0b98a1c09ef15c81df
+#EXTINF:-1 tvg-id="R49753_0" tvg-name="11-30 09:30 NBA 勇士 vs 快船 (105-103) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png" group-title="赛事回放",11-30 09:30 NBA 勇士 vs 快船 (105-103) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d6a734eb5001834830332859996/playlist_eof.m3u8?t=6b0d587f&us=6c535c4fbc&sign=d548e0cfcf5b0e48fa9d30680cea302a
+#EXTINF:-1 tvg-id="R49753_0" tvg-name="11-30 09:30 NBA 勇士 vs 快船 (105-103) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png" group-title="赛事回放",11-30 09:30 NBA 勇士 vs 快船 (105-103) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/506e7fff5001834830218541579/playlist_eof.m3u8?t=6b0d587f&us=6c535c4fbc&sign=fcc61fe75e7eda0332d6ad660e111c26
+#EXTINF:-1 tvg-id="R49753_0" tvg-name="11-30 09:30 NBA 勇士 vs 快船 (105-103) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png" group-title="赛事回放",11-30 09:30 NBA 勇士 vs 快船 (105-103) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b2eb9d895001834830383259778/playlist_eof.m3u8?t=6b0d587f&us=6c535c4fbc&sign=f240a7491ecbc0b149a74289651c83af
+#EXTINF:-1 tvg-id="R49651_0" tvg-name="11-30 09:00 墨西超 瓜达拉哈拉 vs 帕丘卡 (4-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/872867a492989e6a9a0785cfd0a40680.png" group-title="赛事回放",11-30 09:00 墨西超 瓜达拉哈拉 vs 帕丘卡 (4-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/168eb93a5001834830381147382/playlist_eof.m3u8?t=6b0d5773&us=71f6c4aad7&sign=2ceeece1a077895ce3498e0911319fd2
+#EXTINF:-1 tvg-id="R49768_0" tvg-name="11-30 08:10 世预美 波多黎各 vs 乌拉圭 (82-87) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/6a4568cb68adf4abc0d44b53931c56e9.png" group-title="赛事回放",11-30 08:10 世预美 波多黎各 vs 乌拉圭 (82-87) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a82e39d75001834830369240019/playlist_eof.m3u8?t=6b0d5852&us=b44395ab8a&sign=8304afe205b2761f7ab80082c0df8ca7
+#EXTINF:-1 tvg-id="R49768_0" tvg-name="11-30 08:10 世预美 波多黎各 vs 乌拉圭 (82-87) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/6a4568cb68adf4abc0d44b53931c56e9.png" group-title="赛事回放",11-30 08:10 世预美 波多黎各 vs 乌拉圭 (82-87) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0a30abf05001834830336800511/playlist_eof.m3u8?t=6b0d5852&us=b44395ab8a&sign=226a3334d16f5efa659dc3d1add7c5a7
+#EXTINF:-1 tvg-id="R49650_0" tvg-name="11-30 07:30 哥伦甲 麦德林独立 vs 云斯卡尔达斯 (1-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/9a1ee5be318243119bc7dede91e375ea.png" group-title="赛事回放",11-30 07:30 哥伦甲 麦德林独立 vs 云斯卡尔达斯 (1-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c140bebe5001834830366242846/playlist_eof.m3u8?t=6b0d5822&us=930f08c312&sign=0072cfbc9066fd1d9633f258a8e5a1fb
+#EXTINF:-1 tvg-id="R49648_0" tvg-name="11-30 07:30 智利甲 拉卡莱拉联 vs 康塞普西翁大学 (2-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/5e2db890ff3abaf6db387f1e324a25af.png" group-title="赛事回放",11-30 07:30 智利甲 拉卡莱拉联 vs 康塞普西翁大学 (2-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/556f33365001834830280191183/playlist_eof.m3u8?t=6b0d5869&us=825ac5c898&sign=4f40c29f1bd9bf12fcb4e31bf017fcfb
+#EXTINF:-1 tvg-id="R49647_0" tvg-name="11-30 07:30 智利甲 努布伦斯 vs 科布雷萨尔 (2-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/1cc8fde7becd389f88e35e0b498202bd.png" group-title="赛事回放",11-30 07:30 智利甲 努布伦斯 vs 科布雷萨尔 (2-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/804be4655001834830365794923/playlist_eof.m3u8?t=6b0d5869&us=825ac5c898&sign=753b5f540421c989017cc56098517d9b
+#EXTINF:-1 tvg-id="R49646_0" tvg-name="11-30 07:30 阿甲 博卡青年 vs 拉普拉塔体操 (0-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/dadc7fc58b2f470a8986ee1bee0cccbe.png" group-title="赛事回放",11-30 07:30 阿甲 博卡青年 vs 拉普拉塔体操 (0-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/163e381d5001834830374393407/playlist_eof.m3u8?t=6b0d5833&us=dde572aaba&sign=ac3c7cddcab54926068a40d3ab40d1da
+#EXTINF:-1 tvg-id="R49645_0" tvg-name="11-30 07:30 智利甲 埃弗顿VM vs 奥伊金斯 (2-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/a15d3c8133c8468043cc3ba9ad2dd4e9.png" group-title="赛事回放",11-30 07:30 智利甲 埃弗顿VM vs 奥伊金斯 (2-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/172044d35001834830207531174/playlist_eof.m3u8?t=6b0d576d&us=9c2102aa6a&sign=142063877b0632d8158c227f63f78f42
+#EXTINF:-1 tvg-id="R49644_0" tvg-name="11-30 07:30 智利甲 奥达科斯 vs 帕莱斯蒂诺 (2-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/7a8bb950293508aeb3199de3c45dd418.png" group-title="赛事回放",11-30 07:30 智利甲 奥达科斯 vs 帕莱斯蒂诺 (2-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/98ab6e785001834830321643934/playlist_eof.m3u8?t=6b0d589b&us=5732fccdd3&sign=8fd385a25c5071ce26b945fb6038c79b
+#EXTINF:-1 tvg-id="R49838_0" tvg-name="11-30 07:15 国际友谊 阿根廷女足 vs 德国女足 (2-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/ca58b49687d04784454ed571f7f86b52.png" group-title="赛事回放",11-30 07:15 国际友谊 阿根廷女足 vs 德国女足 (2-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/19d191a15001834830207684296/playlist_eof.m3u8?t=6b0d576f&us=bc3918dfdd&sign=dc67843c77abfa44ca34d78175161310
+#EXTINF:-1 tvg-id="R49767_0" tvg-name="11-30 07:10 世预美 巴拿马 vs 巴哈马 (71-82) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/149d91f2045474fdc44d8fa2a8df5d07.png" group-title="赛事回放",11-30 07:10 世预美 巴拿马 vs 巴哈马 (71-82) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ba33a2d35001834830209902107/playlist_eof.m3u8?t=6b0d5786&us=390a632e21&sign=617e7823e6ccadfff04458a87c96dd8c
+#EXTINF:-1 tvg-id="R49767_0" tvg-name="11-30 07:10 世预美 巴拿马 vs 巴哈马 (71-82) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/149d91f2045474fdc44d8fa2a8df5d07.png" group-title="赛事回放",11-30 07:10 世预美 巴拿马 vs 巴哈马 (71-82) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/85b98d585001834830277205354/playlist_eof.m3u8?t=6b0d5786&us=390a632e21&sign=d4f4f89a26a8ade3f6305498d19d58f2
+#EXTINF:-1 tvg-id="R49940_0" tvg-name="11-30 07:00 NCAA 加州州立弗雷斯诺分校 vs 南达科他州立大学 (81-79) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f2fef1d204b73fb9953234dc9e371c37.png" group-title="赛事回放",11-30 07:00 NCAA 加州州立弗雷斯诺分校 vs 南达科他州立大学 (81-79) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/795029f45001834830372200935/playlist_eof.m3u8?t=6b0d578e&us=eaf92e1f62&sign=34ce0a004578c48d49094327567c8930
+#EXTINF:-1 tvg-id="R49752_0" tvg-name="11-30 07:00 NBA 开拓者 vs 鹈鹕 (112-109) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4512175b1415f69816e816160093bcc0.png" group-title="赛事回放",11-30 07:00 NBA 开拓者 vs 鹈鹕 (112-109) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e487ddda5001834830370476325/playlist_eof.m3u8?t=6b0d5817&us=2796ae8826&sign=9953584d7d582c868e56d18ad55e847e
+#EXTINF:-1 tvg-id="R49752_0" tvg-name="11-30 07:00 NBA 开拓者 vs 鹈鹕 (112-109) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4512175b1415f69816e816160093bcc0.png" group-title="赛事回放",11-30 07:00 NBA 开拓者 vs 鹈鹕 (112-109) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e24570035001834830370387873/playlist_eof.m3u8?t=6b0d5817&us=2796ae8826&sign=4109cefe45bfdb8aa09ba56b11b1eb21
+#EXTINF:-1 tvg-id="R49752_0" tvg-name="11-30 07:00 NBA 开拓者 vs 鹈鹕 (112-109) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4512175b1415f69816e816160093bcc0.png" group-title="赛事回放",11-30 07:00 NBA 开拓者 vs 鹈鹕 (112-109) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e90b4d795001834830370651662/playlist_eof.m3u8?t=6b0d5817&us=2796ae8826&sign=59ef938ac8c06b84ca3572d2582f3c3a
+#EXTINF:-1 tvg-id="R49751_0" tvg-name="11-30 07:00 NBA 猛龙 vs 掘金 (118-105) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png" group-title="赛事回放",11-30 07:00 NBA 猛龙 vs 掘金 (118-105) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d856c1a05001834830363191578/playlist_eof.m3u8?t=6b0d5875&us=0bbcd3a1c2&sign=8722863f869afa7d2a7a6f4cfc46313c
+#EXTINF:-1 tvg-id="R49751_0" tvg-name="11-30 07:00 NBA 猛龙 vs 掘金 (118-105) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png" group-title="赛事回放",11-30 07:00 NBA 猛龙 vs 掘金 (118-105) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/16e9fa865001834830207501110/playlist_eof.m3u8?t=6b0d5875&us=0bbcd3a1c2&sign=fd99ba661430452ffcd7e0197083ae0a
+#EXTINF:-1 tvg-id="R49751_0" tvg-name="11-30 07:00 NBA 猛龙 vs 掘金 (118-105) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png" group-title="赛事回放",11-30 07:00 NBA 猛龙 vs 掘金 (118-105) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8c11edfa5001834830331965370/playlist_eof.m3u8?t=6b0d5875&us=0bbcd3a1c2&sign=0b622002977d362603ed770985e6c05a
+#EXTINF:-1 tvg-id="R49750_0" tvg-name="11-30 07:00 NBA 尼克斯 vs 老鹰 (108-132) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="赛事回放",11-30 07:00 NBA 尼克斯 vs 老鹰 (108-132) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5015d6bf5001834830320808768/playlist_eof.m3u8?t=6b0d579c&us=e7d7f98e86&sign=c4407c5790eb599b0cb754e074f74d6c
+#EXTINF:-1 tvg-id="R49750_0" tvg-name="11-30 07:00 NBA 尼克斯 vs 老鹰 (108-132) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="赛事回放",11-30 07:00 NBA 尼克斯 vs 老鹰 (108-132) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/144d93fe5001834830319653842/playlist_eof.m3u8?t=6b0d579c&us=e7d7f98e86&sign=b05d648e407f37ea271764bea24fbe3f
+#EXTINF:-1 tvg-id="R49750_0" tvg-name="11-30 07:00 NBA 尼克斯 vs 老鹰 (108-132) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="赛事回放",11-30 07:00 NBA 尼克斯 vs 老鹰 (108-132) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/78f50c395001834830324393363/playlist_eof.m3u8?t=6b0d579c&us=e7d7f98e86&sign=cb478c525fe65ad3d830cef1831f873e
+#EXTINF:-1 tvg-id="R49749_0" tvg-name="11-30 07:00 NBA 活塞 vs 魔术 (101-108) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/3f82122a48e98eaccc5e71307eba801a.png" group-title="赛事回放",11-30 07:00 NBA 活塞 vs 魔术 (101-108) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/df84c8fd5001834830370229782/playlist_eof.m3u8?t=6b0d57a3&us=ad4c5e7488&sign=33dccffef3f20d870471ce61f8480bba
+#EXTINF:-1 tvg-id="R49749_0" tvg-name="11-30 07:00 NBA 活塞 vs 魔术 (101-108) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/3f82122a48e98eaccc5e71307eba801a.png" group-title="赛事回放",11-30 07:00 NBA 活塞 vs 魔术 (101-108) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fa570def5001834830275889739/playlist_eof.m3u8?t=6b0d57a3&us=ad4c5e7488&sign=6998c46ccdc45fd29df70a7b84d7364b
+#EXTINF:-1 tvg-id="R49749_0" tvg-name="11-30 07:00 NBA 活塞 vs 魔术 (101-108) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/3f82122a48e98eaccc5e71307eba801a.png" group-title="赛事回放",11-30 07:00 NBA 活塞 vs 魔术 (101-108) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e25538915001834830370393120/playlist_eof.m3u8?t=6b0d57a3&us=ad4c5e7488&sign=3e9b3e1d063bb51e129e932458a1ff2e
+#EXTINF:-1 tvg-id="R48767_0" tvg-name="11-30 07:00 巴拉甲 圣洛伦佐体育会 vs 艾美利亚诺体育 (4-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/ed26535c0328426c282e320d201c18e6.png" group-title="赛事回放",11-30 07:00 巴拉甲 圣洛伦佐体育会 vs 艾美利亚诺体育 (4-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8c103fda5001834830331962139/playlist_eof.m3u8?t=6b0d5781&us=ea49ee4c79&sign=67814ca5aeb2d7efc2f0ce4234b121ff
+#EXTINF:-1 tvg-id="R48765_0" tvg-name="11-30 07:00 巴拉甲 亚松森自由 vs 五月二日体育会 (3-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/a82c9684d567971fb6a08d24d027892a.png" group-title="赛事回放",11-30 07:00 巴拉甲 亚松森自由 vs 五月二日体育会 (3-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c672ea5b5001834830373228580/playlist_eof.m3u8?t=6b0d5792&us=9b5d0b1376&sign=00b2e32509297d700550d7e6faea5fa4
+#EXTINF:-1 tvg-id="R49643_0" tvg-name="11-30 06:30 委内超 塔奇拉竞技 vs 卡拉波波 (2-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/9829676db6c5f615b441eb7b13a8b413.png" group-title="赛事回放",11-30 06:30 委内超 塔奇拉竞技 vs 卡拉波波 (2-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/37fb60685001834830364993674/playlist_eof.m3u8?t=6b0d587d&us=905499a310&sign=887995e84b0d1deaa602ed37c95ab85a
+#EXTINF:-1 tvg-id="R49608_0" tvg-name="11-30 06:30 巴西甲 米内罗竞技 vs 瓦斯科达伽马 (0-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/079e86cebd6511ce807cc6073a3e26ee.png" group-title="赛事回放",11-30 06:30 巴西甲 米内罗竞技 vs 瓦斯科达伽马 (0-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a3ab86485001834830369066849/playlist_eof.m3u8?t=6b0d5836&us=a7950d39b1&sign=344ffb79f7edcf3859a5b6532f0baed1
+#EXTINF:-1 tvg-id="R49938_0" tvg-name="11-30 06:00 NCAA 德州州立 vs 尼古拉斯州立大学 (82-61) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ffe5ea24159c4a4f92c81c6ec48bc0d2.png" group-title="赛事回放",11-30 06:00 NCAA 德州州立 vs 尼古拉斯州立大学 (82-61) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a41d72155001834830281204573/playlist_eof.m3u8?t=6b0d586b&us=1d97f1f55c&sign=aa383aecb3ee0d4051731338fb5a9233
+#EXTINF:-1 tvg-id="R49937_0" tvg-name="11-30 06:00 NCAA 新奥尔良大学 vs 佛罗里达湾岸大学 (86-95) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/deb9706e85d644999ab97c6175c05255.png" group-title="赛事回放",11-30 06:00 NCAA 新奥尔良大学 vs 佛罗里达湾岸大学 (86-95) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2a3faebd5001834830330089584/playlist_eof.m3u8?t=6b0d57b4&us=036d3dc1d7&sign=ac1157ddc6495ad0e3e46368ff0571eb
+#EXTINF:-1 tvg-id="R49936_0" tvg-name="11-30 06:00 NCAA 萨姆福德学院 vs 波因特大学 (108-63) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/2a86ff0133f11dc4f28496985762dd00.png" group-title="赛事回放",11-30 06:00 NCAA 萨姆福德学院 vs 波因特大学 (108-63) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8043e9725001834830331445180/playlist_eof.m3u8?t=6b0d576a&us=b6387d31df&sign=7881d81392dbd95440f47dff96951428
+#EXTINF:-1 tvg-id="R49848_0" tvg-name="11-30 06:00 哥斯乙 格雷西亚市政 vs 萨尔基 (1-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/3b444f4c4f81549d024c9e67422c76bf.png" group-title="赛事回放",11-30 06:00 哥斯乙 格雷西亚市政 vs 萨尔基 (1-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1081566b5001834830367338888/playlist_eof.m3u8?t=6b0d57cd&us=99e13e29ad&sign=84fae328048bb78dd646b1d861a6cefb
+#EXTINF:-1 tvg-id="R49748_0" tvg-name="11-30 06:00 NBA 爵士 vs 太阳 (112-105) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="赛事回放",11-30 06:00 NBA 爵士 vs 太阳 (112-105) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e07507dd5001834830315660568/playlist_eof.m3u8?t=6b0d5806&us=4fd0f01874&sign=c8386c41cffd73bc66d98ff01f853caa
+#EXTINF:-1 tvg-id="R49748_0" tvg-name="11-30 06:00 NBA 爵士 vs 太阳 (112-105) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="赛事回放",11-30 06:00 NBA 爵士 vs 太阳 (112-105) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/bf24a2445001834830366177980/playlist_eof.m3u8?t=6b0d5806&us=4fd0f01874&sign=b9c41ae036cd86a7c0aad820f60345f9
+#EXTINF:-1 tvg-id="R49748_0" tvg-name="11-30 06:00 NBA 爵士 vs 太阳 (112-105) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="赛事回放",11-30 06:00 NBA 爵士 vs 太阳 (112-105) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/109006555001834830367342142/playlist_eof.m3u8?t=6b0d5806&us=4fd0f01874&sign=26ccb0abd83e6b761c24a794fc9dc15d
+#EXTINF:-1 tvg-id="R49607_0" tvg-name="11-30 05:30 巴西甲 米拉索 vs 巴拉纳竞技 (3-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/b20645448c644b701286477f55b11e24.png" group-title="赛事回放",11-30 05:30 巴西甲 米拉索 vs 巴拉纳竞技 (3-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5f7748d85001834830327333950/playlist_eof.m3u8?t=6b0d579d&us=a751b6f6f5&sign=e500c2f3e27104d5519fc84b07c376f1
+#EXTINF:-1 tvg-id="R49606_0" tvg-name="11-30 05:30 巴西甲 科林蒂安 vs 格雷米奥 (3-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/aa4d61da1df31972e52e1e62f90ec558.png" group-title="赛事回放",11-30 05:30 巴西甲 科林蒂安 vs 格雷米奥 (3-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e765b2e05001834830315956518/playlist_eof.m3u8?t=6b0d57b2&us=ff0534f275&sign=9e4729b04c9baaab2b30c8b283570a30
+#EXTINF:-1 tvg-id="R49605_0" tvg-name="11-30 05:30 巴西甲 巴西国际 vs 布拉干蒂诺RB (1-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/7fc8831956b0f4fab51d0390a3957780.png" group-title="赛事回放",11-30 05:30 巴西甲 巴西国际 vs 布拉干蒂诺RB (1-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/78f042b95001834830365441751/playlist_eof.m3u8?t=6b0d57f3&us=a6bb748f5f&sign=384bd2495e1046736f9572f60c5fd1b3
+#EXTINF:-1 tvg-id="R49642_0" tvg-name="11-30 05:15 玻利甲 玻利瓦尔 vs 拉巴斯准备 (2-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/97b953630af2877305a6bcb90444dc72.png" group-title="赛事回放",11-30 05:15 玻利甲 玻利瓦尔 vs 拉巴斯准备 (2-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/985a50e05001834830355945147/playlist_eof.m3u8?t=6b0d5794&us=5a98236e2b&sign=be087f6aff5440bb60e2381875838524
+#EXTINF:-1 tvg-id="R49766_0" tvg-name="11-30 05:10 世预美 阿根廷 vs 加拿大 (85-68) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/6e5e225ce91a7417bfa1cabe7cebf054.png" group-title="赛事回放",11-30 05:10 世预美 阿根廷 vs 加拿大 (85-68) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9dd22d415001834830362966174/playlist_eof.m3u8?t=6b0d57f3&us=a6bb748f5f&sign=d1ed998e919a70b5a25927f29dd0c41e
+#EXTINF:-1 tvg-id="R49766_0" tvg-name="11-30 05:10 世预美 阿根廷 vs 加拿大 (85-68) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/6e5e225ce91a7417bfa1cabe7cebf054.png" group-title="赛事回放",11-30 05:10 世预美 阿根廷 vs 加拿大 (85-68) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3b2d84145001834830354260722/playlist_eof.m3u8?t=6b0d57f3&us=a6bb748f5f&sign=a643ec72ffc0a934e9e094b88f0259c5
+#EXTINF:-1 tvg-id="R49935_0" tvg-name="11-30 05:00 NCAA 斯坦福大学 vs 波特兰大学 (81-60) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0660145d02d7434f8659c648f9c87ecc.png" group-title="赛事回放",11-30 05:00 NCAA 斯坦福大学 vs 波特兰大学 (81-60) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c2daf9645001834830359532677/playlist_eof.m3u8?t=6b0d5796&us=e3febd4b93&sign=209cd15838aa0d0ff9f288dfa7740d96
+#EXTINF:-1 tvg-id="R49933_0" tvg-name="11-30 05:00 NCAA 北达科他州立大学 vs 博伊西州立大学 (73-97) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/6467663fcb634f6b9987526c331abe65.png" group-title="赛事回放",11-30 05:00 NCAA 北达科他州立大学 vs 博伊西州立大学 (73-97) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/84ab9e205001834830365950843/playlist_eof.m3u8?t=6b0d57e5&us=86165181f9&sign=6a5aed8266663589cd0c129435f66081
+#EXTINF:-1 tvg-id="R49932_0" tvg-name="11-30 05:00 NCAA 艾德华兹维尔大学 vs 德州圣安东尼大学 (81-65) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/a7751fb03641945dc630f194bff65fda.png" group-title="赛事回放",11-30 05:00 NCAA 艾德华兹维尔大学 vs 德州圣安东尼大学 (81-65) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fc3b33bd5001834830275921437/playlist_eof.m3u8?t=6b0d5847&us=50965f8633&sign=275c798566902e2a738ea49c06539cea
+#EXTINF:-1 tvg-id="R49931_0" tvg-name="11-30 05:00 NCAA 美国大学 vs 汉普顿大学 (78-61) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/094aa981935f08fead91573b3ff4309e.png" group-title="赛事回放",11-30 05:00 NCAA 美国大学 vs 汉普顿大学 (78-61) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4038514b5001834830201174601/playlist_eof.m3u8?t=6b0d57ef&us=97d73b521f&sign=084acb6085d52396873d2fa6449c055d
+#EXTINF:-1 tvg-id="R49747_0" tvg-name="11-30 05:00 NBA 马刺 vs 凯尔特人 (126-105) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png" group-title="赛事回放",11-30 05:00 NBA 马刺 vs 凯尔特人 (126-105) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/916e8da05001834830202311002/playlist_eof.m3u8?t=6b0d584d&us=66efb253f9&sign=fcf9df180ddb2a9b4a8a0bcfdb37970d
+#EXTINF:-1 tvg-id="R49747_0" tvg-name="11-30 05:00 NBA 马刺 vs 凯尔特人 (126-105) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png" group-title="赛事回放",11-30 05:00 NBA 马刺 vs 凯尔特人 (126-105) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3f946c035001834830354429982/playlist_eof.m3u8?t=6b0d584d&us=66efb253f9&sign=62283c778824a19312ebe8e1ea0c6d2d
+#EXTINF:-1 tvg-id="R49747_0" tvg-name="11-30 05:00 NBA 马刺 vs 凯尔特人 (126-105) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png" group-title="赛事回放",11-30 05:00 NBA 马刺 vs 凯尔特人 (126-105) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f7fe9ac55001834830275783718/playlist_eof.m3u8?t=6b0d584d&us=66efb253f9&sign=cf12a968c35b7e668feab18a9012b1d0
+#EXTINF:-1 tvg-id="R49746_0" tvg-name="11-30 05:00 NBA 灰熊 vs 湖人 (95-103) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png" group-title="赛事回放",11-30 05:00 NBA 灰熊 vs 湖人 (95-103) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/21b6aa965001834830316156515/playlist_eof.m3u8?t=6b0d57d4&us=c80695398e&sign=599ffc5edc6c0f3908c865a17ea31ea9
+#EXTINF:-1 tvg-id="R49746_0" tvg-name="11-30 05:00 NBA 灰熊 vs 湖人 (95-103) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png" group-title="赛事回放",11-30 05:00 NBA 灰熊 vs 湖人 (95-103) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a5efa3c75001834830274527599/playlist_eof.m3u8?t=6b0d57d4&us=c80695398e&sign=1aa9cc29670d6c4326451f78e4869102
+#EXTINF:-1 tvg-id="R49746_0" tvg-name="11-30 05:00 NBA 灰熊 vs 湖人 (95-103) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png" group-title="赛事回放",11-30 05:00 NBA 灰熊 vs 湖人 (95-103) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e635d15b5001834830363779012/playlist_eof.m3u8?t=6b0d57d4&us=c80695398e&sign=479330e8addb55a81c511ca81fbbc006
+#EXTINF:-1 tvg-id="R49641_0" tvg-name="11-30 05:00 智利甲 天主大学 vs 瓦奇巴托 (2-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/d2c51e33f6e7a7a3eed10d03fdb9ffb8.png" group-title="赛事回放",11-30 05:00 智利甲 天主大学 vs 瓦奇巴托 (2-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fb96e1d75001834830312727246/playlist_eof.m3u8?t=6b0d5836&us=a7950d39b1&sign=4b5dc9359a7e0deff0132a03d7fdf507
+#EXTINF:-1 tvg-id="R49640_0" tvg-name="11-30 05:00 智利甲 康塞普西翁 vs 智利大学 (1-5) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/a14751ea68523dd03173b441cf5da14d.png" group-title="赛事回放",11-30 05:00 智利甲 康塞普西翁 vs 智利大学 (1-5) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d077b4d95001834830356060925/playlist_eof.m3u8?t=6b0d5758&us=e92ead3bd9&sign=9395636b9fbcf4a392d8b5db9bfc72a5
+#EXTINF:-1 tvg-id="R49934_0" tvg-name="11-30 04:30 NCAA 南佛罗里达大学 vs 圣路易斯大学 (87-84) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/c302468a4da64aad8a507b790cddd007.png" group-title="赛事回放",11-30 04:30 NCAA 南佛罗里达大学 vs 圣路易斯大学 (87-84) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c773ad1a5001834830359723242/playlist_eof.m3u8?t=6b0d589a&us=6c5f3c9066&sign=4a3272e8514f3c86d8e027beb89b634e
+#EXTINF:-1 tvg-id="R49745_0" tvg-name="11-30 04:30 NBA 骑士 vs 热火 (119-124) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png" group-title="赛事回放",11-30 04:30 NBA 骑士 vs 热火 (119-124) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f08ef54a5001834830200025408/playlist_eof.m3u8?t=6b0d57d5&us=9be616dcf1&sign=d398c4bccfd7f430baf191247a9ba962
+#EXTINF:-1 tvg-id="R49745_0" tvg-name="11-30 04:30 NBA 骑士 vs 热火 (119-124) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png" group-title="赛事回放",11-30 04:30 NBA 骑士 vs 热火 (119-124) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/eebc47385001834830360048761/playlist_eof.m3u8?t=6b0d57d5&us=9be616dcf1&sign=8d16a3481f4c492ad7a8ae4a1226e5d8
+#EXTINF:-1 tvg-id="R49745_0" tvg-name="11-30 04:30 NBA 骑士 vs 热火 (119-124) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png" group-title="赛事回放",11-30 04:30 NBA 骑士 vs 热火 (119-124) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/01977ab95001834830360870921/playlist_eof.m3u8?t=6b0d57d5&us=9be616dcf1&sign=e7de949d9f1ca8db0bd30493427be547
+#EXTINF:-1 tvg-id="R49639_0" tvg-name="11-30 04:30 葡超 波尔图 vs 葡萄牙体育 (2-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png" group-title="赛事回放",11-30 04:30 葡超 波尔图 vs 葡萄牙体育 (2-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/640791195001834830310833819/playlist_eof.m3u8?t=6b0d5836&us=a7950d39b1&sign=c50407d7199953386b60be0b92f29c78
+#EXTINF:-1 tvg-id="R49639_0" tvg-name="11-30 04:30 葡超 波尔图 vs 葡萄牙体育 (2-0) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png" group-title="赛事回放",11-30 04:30 葡超 波尔图 vs 葡萄牙体育 (2-0) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a5b2e8785001834830311384087/playlist_eof.m3u8?t=6b0d5836&us=a7950d39b1&sign=cbb753fd56e52a461fcc62be4953dff4
+#EXTINF:-1 tvg-id="R48764_0" tvg-name="11-30 04:30 巴拉甲 波特诺山丘 vs 亚松森瓜拉尼 (0-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/c210e6c1fadf9e292797da2cdf685555.jpg" group-title="赛事回放",11-30 04:30 巴拉甲 波特诺山丘 vs 亚松森瓜拉尼 (0-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4bf754f75001834830361736116/playlist_eof.m3u8?t=6b0d589a&us=6c5f3c9066&sign=45bba742a4faa5a918799979f86be4e8
+#EXTINF:-1 tvg-id="R49929_0" tvg-name="11-30 04:00 NCAA 朗沃德大学 vs 马里兰东海岸大学 (86-68) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0afbcb26a517c5c635df80bfc2281336.png" group-title="赛事回放",11-30 04:00 NCAA 朗沃德大学 vs 马里兰东海岸大学 (86-68) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f56a91c05001834830197705392/playlist_eof.m3u8?t=6b0d5776&us=e413b6da74&sign=605abe0a78390b76ae8a78a82d53a069
+#EXTINF:-1 tvg-id="R49927_0" tvg-name="11-30 04:00 NCAA 夏洛特大学 vs 西卡罗来纳大学 (84-77) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0fcba23b6d26bef791687fbcb5219faa.png" group-title="赛事回放",11-30 04:00 NCAA 夏洛特大学 vs 西卡罗来纳大学 (84-77) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/640811115001834830310834540/playlist_eof.m3u8?t=6b0d57fa&us=ac3f754cfd&sign=3fb36e6359df4ba580fc82789518b509
+#EXTINF:-1 tvg-id="4661-1" tvg-name="NBA | 2026年11月30日 森林狼 vs 国王 赛事回放 | 10:00 | 98-116 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32264-76c89de3da2f4a608dd7e160df018139.jpg" group-title="赛事回放",NBA | 2026年11月30日 森林狼 vs 国王 赛事回放 | 10:00 | 98-116 - 标清回放
+https://www.rtmpcdn.com/vodplay/32264/ba9448e05001834830288046654.m3u8
+#EXTINF:-1 tvg-id="4661-2" tvg-name="NBA | 2026年11月30日 森林狼 vs 国王 赛事回放 | 10:00 | 98-116 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32264-4baae6f2585640339ca49e32f1110709.jpg" group-title="赛事回放",NBA | 2026年11月30日 森林狼 vs 国王 赛事回放 | 10:00 | 98-116 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32264/0dd66a8b5001834830343799487.m3u8
+#EXTINF:-1 tvg-id="4661-3" tvg-name="NBA | 2026年11月30日 森林狼 vs 国王 赛事回放 | 10:00 | 98-116 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32264-b0fb3e5fa64a425b9f5b1325ee7433ba.jpg" group-title="赛事回放",NBA | 2026年11月30日 森林狼 vs 国王 赛事回放 | 10:00 | 98-116 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32264/5586f79b5001834830378850601.m3u8
+#EXTINF:-1 tvg-id="4660-1" tvg-name="NBA | 2026年11月30日 快船 vs 勇士 赛事回放 | 09:30 | 105-103 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32263-f6dbe4c3d8c94b34b04e023b48219cfd.jpg" group-title="赛事回放",NBA | 2026年11月30日 快船 vs 勇士 赛事回放 | 09:30 | 105-103 - 标清回放
+https://www.rtmpcdn.com/vodplay/32263/d6a734eb5001834830332859996.m3u8
+#EXTINF:-1 tvg-id="4660-2" tvg-name="NBA | 2026年11月30日 快船 vs 勇士 赛事回放 | 09:30 | 105-103 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32263-79904131f50b4246967bef737af13ee7.jpg" group-title="赛事回放",NBA | 2026年11月30日 快船 vs 勇士 赛事回放 | 09:30 | 105-103 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32263/506e7fff5001834830218541579.m3u8
+#EXTINF:-1 tvg-id="4660-3" tvg-name="NBA | 2026年11月30日 快船 vs 勇士 赛事回放 | 09:30 | 105-103 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32263-37764059099f44ca912955b1ba5b16a1.jpg" group-title="赛事回放",NBA | 2026年11月30日 快船 vs 勇士 赛事回放 | 09:30 | 105-103 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32263/b2eb9d895001834830383259778.m3u8
+#EXTINF:-1 tvg-id="4657-1" tvg-name="NBA | 2026年11月30日 鹈鹕 vs 开拓者 赛事回放 | 07:00 | 112-109 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32262-326305e8efaa4e10bc6632c4fca155dd.jpg" group-title="赛事回放",NBA | 2026年11月30日 鹈鹕 vs 开拓者 赛事回放 | 07:00 | 112-109 - 标清回放
+https://www.rtmpcdn.com/vodplay/32262/e487ddda5001834830370476325.m3u8
+#EXTINF:-1 tvg-id="4657-2" tvg-name="NBA | 2026年11月30日 鹈鹕 vs 开拓者 赛事回放 | 07:00 | 112-109 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32262-13c2a5d329dc446b9be7927d283e3951.jpg" group-title="赛事回放",NBA | 2026年11月30日 鹈鹕 vs 开拓者 赛事回放 | 07:00 | 112-109 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32262/e24570035001834830370387873.m3u8
+#EXTINF:-1 tvg-id="4657-3" tvg-name="NBA | 2026年11月30日 鹈鹕 vs 开拓者 赛事回放 | 07:00 | 112-109 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32262-37d09c2d6f3641f7b9b3d9bc7964ac31.jpg" group-title="赛事回放",NBA | 2026年11月30日 鹈鹕 vs 开拓者 赛事回放 | 07:00 | 112-109 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32262/e90b4d795001834830370651662.m3u8
+#EXTINF:-1 tvg-id="4654-1" tvg-name="NBA | 2026年11月30日 魔术 vs 活塞 赛事回放 | 07:00 | 101-108 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32259-1ff89275be044582a86da71c99a1d391.jpg" group-title="赛事回放",NBA | 2026年11月30日 魔术 vs 活塞 赛事回放 | 07:00 | 101-108 - 标清回放
+https://www.rtmpcdn.com/vodplay/32259/df84c8fd5001834830370229782.m3u8
+#EXTINF:-1 tvg-id="4654-2" tvg-name="NBA | 2026年11月30日 魔术 vs 活塞 赛事回放 | 07:00 | 101-108 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32259-2531cb73352f43a999072063bfd91e67.jpg" group-title="赛事回放",NBA | 2026年11月30日 魔术 vs 活塞 赛事回放 | 07:00 | 101-108 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32259/fa570def5001834830275889739.m3u8
+#EXTINF:-1 tvg-id="4654-3" tvg-name="NBA | 2026年11月30日 魔术 vs 活塞 赛事回放 | 07:00 | 101-108 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32259-3497ac58e2934f08a23c0e58a9b0346b.jpg" group-title="赛事回放",NBA | 2026年11月30日 魔术 vs 活塞 赛事回放 | 07:00 | 101-108 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32259/e25538915001834830370393120.m3u8
+#EXTINF:-1 tvg-id="4656-1" tvg-name="NBA | 2026年11月30日 掘金 vs 猛龙 赛事回放 | 07:00 | 118-105 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32261-e29ebbcacbd84dcc96f614c6aa66c029.jpg" group-title="赛事回放",NBA | 2026年11月30日 掘金 vs 猛龙 赛事回放 | 07:00 | 118-105 - 标清回放
+https://www.rtmpcdn.com/vodplay/32261/d856c1a05001834830363191578.m3u8
+#EXTINF:-1 tvg-id="4656-2" tvg-name="NBA | 2026年11月30日 掘金 vs 猛龙 赛事回放 | 07:00 | 118-105 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32261-161bdd7b8d3d4d088c822377c975b0cf.jpg" group-title="赛事回放",NBA | 2026年11月30日 掘金 vs 猛龙 赛事回放 | 07:00 | 118-105 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32261/16e9fa865001834830207501110.m3u8
+#EXTINF:-1 tvg-id="4656-3" tvg-name="NBA | 2026年11月30日 掘金 vs 猛龙 赛事回放 | 07:00 | 118-105 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32261-19fa659846264dff8999d639eb18fc47.jpg" group-title="赛事回放",NBA | 2026年11月30日 掘金 vs 猛龙 赛事回放 | 07:00 | 118-105 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32261/8c11edfa5001834830331965370.m3u8
+#EXTINF:-1 tvg-id="4655-1" tvg-name="NBA | 2026年11月30日 老鹰 vs 尼克斯 赛事回放 | 07:00 | 108-132 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32260-c1b03a20cf484d839a1a58b5a27b03de.jpg" group-title="赛事回放",NBA | 2026年11月30日 老鹰 vs 尼克斯 赛事回放 | 07:00 | 108-132 - 标清回放
+https://www.rtmpcdn.com/vodplay/32260/5015d6bf5001834830320808768.m3u8
+#EXTINF:-1 tvg-id="4655-2" tvg-name="NBA | 2026年11月30日 老鹰 vs 尼克斯 赛事回放 | 07:00 | 108-132 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32260-e71b08b3a9bf4e5f8915a609f56efb89.jpg" group-title="赛事回放",NBA | 2026年11月30日 老鹰 vs 尼克斯 赛事回放 | 07:00 | 108-132 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32260/144d93fe5001834830319653842.m3u8
+#EXTINF:-1 tvg-id="4655-3" tvg-name="NBA | 2026年11月30日 老鹰 vs 尼克斯 赛事回放 | 07:00 | 108-132 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32260-714597e8ff6149ab991a4a8e6f25ee8c.jpg" group-title="赛事回放",NBA | 2026年11月30日 老鹰 vs 尼克斯 赛事回放 | 07:00 | 108-132 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32260/78f50c395001834830324393363.m3u8
+#EXTINF:-1 tvg-id="4651-1" tvg-name="NBA | 2026年11月30日 太阳 vs 爵士 赛事回放 | 06:00 | 112-105 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32257-be9167d49df8494eba12e6b50acdf3f1.jpg" group-title="赛事回放",NBA | 2026年11月30日 太阳 vs 爵士 赛事回放 | 06:00 | 112-105 - 标清回放
+https://www.rtmpcdn.com/vodplay/32257/e07507dd5001834830315660568.m3u8
+#EXTINF:-1 tvg-id="4651-2" tvg-name="NBA | 2026年11月30日 太阳 vs 爵士 赛事回放 | 06:00 | 112-105 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32257-51032801e441454d96bb847eb1bc60c9.jpg" group-title="赛事回放",NBA | 2026年11月30日 太阳 vs 爵士 赛事回放 | 06:00 | 112-105 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32257/bf24a2445001834830366177980.m3u8
+#EXTINF:-1 tvg-id="4651-3" tvg-name="NBA | 2026年11月30日 太阳 vs 爵士 赛事回放 | 06:00 | 112-105 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32257-6aa4602b54294a4cbac26939f8cef4f2.jpg" group-title="赛事回放",NBA | 2026年11月30日 太阳 vs 爵士 赛事回放 | 06:00 | 112-105 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32257/109006555001834830367342142.m3u8
+#EXTINF:-1 tvg-id="4646-1" tvg-name="NBA | 2026年11月30日 凯尔特人 vs 马刺 赛事回放 | 05:00 | 126-105 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32256-426e2718ff7c43e6b6fe70f3595fda60.jpg" group-title="赛事回放",NBA | 2026年11月30日 凯尔特人 vs 马刺 赛事回放 | 05:00 | 126-105 - 标清回放
+https://www.rtmpcdn.com/vodplay/32256/916e8da05001834830202311002.m3u8
+#EXTINF:-1 tvg-id="4646-2" tvg-name="NBA | 2026年11月30日 凯尔特人 vs 马刺 赛事回放 | 05:00 | 126-105 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32256-986d1a593ad449e1877cea120098f8fb.jpg" group-title="赛事回放",NBA | 2026年11月30日 凯尔特人 vs 马刺 赛事回放 | 05:00 | 126-105 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32256/3f946c035001834830354429982.m3u8
+#EXTINF:-1 tvg-id="4646-3" tvg-name="NBA | 2026年11月30日 凯尔特人 vs 马刺 赛事回放 | 05:00 | 126-105 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32256-8fbbb23170a749adb23b64fede73afb7.jpg" group-title="赛事回放",NBA | 2026年11月30日 凯尔特人 vs 马刺 赛事回放 | 05:00 | 126-105 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32256/f7fe9ac55001834830275783718.m3u8
+#EXTINF:-1 tvg-id="4645-1" tvg-name="NBA | 2026年11月30日 湖人 vs 灰熊 赛事回放 | 05:00 | 95-103 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32255-ee5136f04bdd4366970d373fbcbb3854.jpg" group-title="赛事回放",NBA | 2026年11月30日 湖人 vs 灰熊 赛事回放 | 05:00 | 95-103 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32255/e635d15b5001834830363779012.m3u8
+#EXTINF:-1 tvg-id="4645-2" tvg-name="NBA | 2026年11月30日 湖人 vs 灰熊 赛事回放 | 05:00 | 95-103 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32255-3b38c260d46f4559aba8129a721d6fb2.jpg" group-title="赛事回放",NBA | 2026年11月30日 湖人 vs 灰熊 赛事回放 | 05:00 | 95-103 - 标清回放
+https://www.rtmpcdn.com/vodplay/32255/21b6aa965001834830316156515.m3u8
+#EXTINF:-1 tvg-id="4645-3" tvg-name="NBA | 2026年11月30日 湖人 vs 灰熊 赛事回放 | 05:00 | 95-103 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32255-9218e5f25cf943ec9f156f3861ce585b.jpg" group-title="赛事回放",NBA | 2026年11月30日 湖人 vs 灰熊 赛事回放 | 05:00 | 95-103 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32255/a5efa3c75001834830274527599.m3u8
+#EXTINF:-1 tvg-id="4653-1" tvg-name="NBA | 2026年11月30日 热火 vs 骑士 赛事回放 | 04:30 | 119-124 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32258-ed9de42c99414aaaaa6c28378ab1ba55.jpg" group-title="赛事回放",NBA | 2026年11月30日 热火 vs 骑士 赛事回放 | 04:30 | 119-124 - 标清回放
+https://www.rtmpcdn.com/vodplay/32258/f08ef54a5001834830200025408.m3u8
+#EXTINF:-1 tvg-id="4653-2" tvg-name="NBA | 2026年11月30日 热火 vs 骑士 赛事回放 | 04:30 | 119-124 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32258-4c4d41a873534ec9b08f2ac2f01a5e10.jpg" group-title="赛事回放",NBA | 2026年11月30日 热火 vs 骑士 赛事回放 | 04:30 | 119-124 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32258/eebc47385001834830360048761.m3u8
+#EXTINF:-1 tvg-id="4653-3" tvg-name="NBA | 2026年11月30日 热火 vs 骑士 赛事回放 | 04:30 | 119-124 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32258-dad1001bb39547199b7932a1c41e674c.jpg" group-title="赛事回放",NBA | 2026年11月30日 热火 vs 骑士 赛事回放 | 04:30 | 119-124 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32258/01977ab95001834830360870921.m3u8
+#EXTINF:-1 tvg-id="4643-1" tvg-name="西甲 | 2026年11月30日 皇家社会 vs 塞维利亚 赛事回放 | 04:00 | 2-4 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939546-d782cb1e884e4d5386fe2cbc9f07b420.jpg" group-title="赛事回放",西甲 | 2026年11月30日 皇家社会 vs 塞维利亚 赛事回放 | 04:00 | 2-4 - 标清回放
+https://www.rtmpcdn.com/vodplay/1939546/5609b22f5001834830310235741.m3u8
+#EXTINF:-1 tvg-id="4643-2" tvg-name="西甲 | 2026年11月30日 皇家社会 vs 塞维利亚 赛事回放 | 04:00 | 2-4 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939546-5e0ce86978b84683ab4a3fdda72df3cc.jpg" group-title="赛事回放",西甲 | 2026年11月30日 皇家社会 vs 塞维利亚 赛事回放 | 04:00 | 2-4 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1939546/ccb814315001834830308003851.m3u8
+#EXTINF:-1 tvg-id="4643-3" tvg-name="西甲 | 2026年11月30日 皇家社会 vs 塞维利亚 赛事回放 | 04:00 | 2-4 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939546-cbf1362bb32243809cce361e50405a9f.jpg" group-title="赛事回放",西甲 | 2026年11月30日 皇家社会 vs 塞维利亚 赛事回放 | 04:00 | 2-4 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1939546/1edaa7995001834830309272238.m3u8
+#EXTINF:-1 tvg-id="4641-1" tvg-name="法甲 | 2026年11月30日 里昂 vs 摩纳哥 赛事回放 | 03:45 | 1-3 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982800-e0faf499444145ce9bdf7988a92d947c.jpg" group-title="赛事回放",法甲 | 2026年11月30日 里昂 vs 摩纳哥 赛事回放 | 03:45 | 1-3 - 标清回放
+https://www.rtmpcdn.com/vodplay/1982800/561a144e5001834830310242328.m3u8
+#EXTINF:-1 tvg-id="4641-2" tvg-name="法甲 | 2026年11月30日 里昂 vs 摩纳哥 赛事回放 | 03:45 | 1-3 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982800-deaac7c2bc6a472c8ad3d8c5158759a8.jpg" group-title="赛事回放",法甲 | 2026年11月30日 里昂 vs 摩纳哥 赛事回放 | 03:45 | 1-3 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1982800/befe33775001834830271522663.m3u8
+#EXTINF:-1 tvg-id="4641-3" tvg-name="法甲 | 2026年11月30日 里昂 vs 摩纳哥 赛事回放 | 03:45 | 1-3 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982800-fa184432854e42d29998933ac6f5b44c.jpg" group-title="赛事回放",法甲 | 2026年11月30日 里昂 vs 摩纳哥 赛事回放 | 03:45 | 1-3 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1982800/d9f441e15001834830356487272.m3u8
+#EXTINF:-1 tvg-id="4642-1" tvg-name="意甲 | 2026年11月30日 科莫 vs 尤文 赛事回放 | 03:45 | 3-0 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030319-739f5518207a48ed92cc6c2b816499eb.jpg" group-title="赛事回放",意甲 | 2026年11月30日 科莫 vs 尤文 赛事回放 | 03:45 | 3-0 - 标清回放
+https://www.rtmpcdn.com/vodplay/2030319/4d91c7bb5001834830273063467.m3u8
+#EXTINF:-1 tvg-id="4642-2" tvg-name="意甲 | 2026年11月30日 科莫 vs 尤文 赛事回放 | 03:45 | 3-0 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030319-3f8afa150d994c74b0a88e70ff843df6.jpg" group-title="赛事回放",意甲 | 2026年11月30日 科莫 vs 尤文 赛事回放 | 03:45 | 3-0 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/2030319/3f1f0fb85001834830347654303.m3u8
+#EXTINF:-1 tvg-id="4642-3" tvg-name="意甲 | 2026年11月30日 科莫 vs 尤文 赛事回放 | 03:45 | 3-0 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030319-9d992e7cc99240798a1505410e9892ca.jpg" group-title="赛事回放",意甲 | 2026年11月30日 科莫 vs 尤文 赛事回放 | 03:45 | 3-0 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/2030319/f60f91e15001834830197799002.m3u8
+#EXTINF:-1 tvg-id="4635-1" tvg-name="德甲 | 2026年11月30日 多特蒙德 vs 勒沃库森 赛事回放 | 02:30 | 1-2 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1984017-fccbf0c0e4fb44569af65a1ac675264d.jpg" group-title="赛事回放",德甲 | 2026年11月30日 多特蒙德 vs 勒沃库森 赛事回放 | 02:30 | 1-2 - 标清回放
+https://www.rtmpcdn.com/vodplay/1984017/6edae6b85001834830341545166.m3u8
+#EXTINF:-1 tvg-id="4635-2" tvg-name="德甲 | 2026年11月30日 多特蒙德 vs 勒沃库森 赛事回放 | 02:30 | 1-2 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1984017-d6285a2b1a184a439ad767c80f5a6914.jpg" group-title="赛事回放",德甲 | 2026年11月30日 多特蒙德 vs 勒沃库森 赛事回放 | 02:30 | 1-2 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1984017/c75f9bb45001834830301977220.m3u8
+#EXTINF:-1 tvg-id="4635-3" tvg-name="德甲 | 2026年11月30日 多特蒙德 vs 勒沃库森 赛事回放 | 02:30 | 1-2 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1984017-a9d3f686edff4d69a9ae855ec0ed09ed.jpg" group-title="赛事回放",德甲 | 2026年11月30日 多特蒙德 vs 勒沃库森 赛事回放 | 02:30 | 1-2 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1984017/2afd618c5001834830340912220.m3u8
+#EXTINF:-1 tvg-id="4629-1" tvg-name="西甲 | 2026年11月30日 塞尔塔 vs 比利亚雷亚尔 赛事回放 | 01:30 | 1-2 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939545-18f73be689634b528043cb35957923c0.jpg" group-title="赛事回放",西甲 | 2026年11月30日 塞尔塔 vs 比利亚雷亚尔 赛事回放 | 01:30 | 1-2 - 标清回放
+https://www.rtmpcdn.com/vodplay/1939545/d8363a485001834830183892749.m3u8
+#EXTINF:-1 tvg-id="4629-2" tvg-name="西甲 | 2026年11月30日 塞尔塔 vs 比利亚雷亚尔 赛事回放 | 01:30 | 1-2 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939545-316700a1657d4770ba70c9f0eeba4409.jpg" group-title="赛事回放",西甲 | 2026年11月30日 塞尔塔 vs 比利亚雷亚尔 赛事回放 | 01:30 | 1-2 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1939545/314330d65001834830347072271.m3u8
+#EXTINF:-1 tvg-id="4629-3" tvg-name="西甲 | 2026年11月30日 塞尔塔 vs 比利亚雷亚尔 赛事回放 | 01:30 | 1-2 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939545-558872a4b17c469b902c916ad4208935.jpg" group-title="赛事回放",西甲 | 2026年11月30日 塞尔塔 vs 比利亚雷亚尔 赛事回放 | 01:30 | 1-2 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1939545/05d165785001834830336645026.m3u8
+#EXTINF:-1 tvg-id="4628-1" tvg-name="意甲 | 2026年11月30日 罗马 vs 蒙扎 赛事回放 | 01:00 | 4-0 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030318-0bd912d37d0445b4ad13a8f8e90c6ca0.jpg" group-title="赛事回放",意甲 | 2026年11月30日 罗马 vs 蒙扎 赛事回放 | 01:00 | 4-0 - 标清回放
+https://www.rtmpcdn.com/vodplay/2030318/cb92e4cf5001834830295549978.m3u8
+#EXTINF:-1 tvg-id="4628-2" tvg-name="意甲 | 2026年11月30日 罗马 vs 蒙扎 赛事回放 | 01:00 | 4-0 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030318-50c6cc3b20f240d2b2f83ac298b5a962.jpg" group-title="赛事回放",意甲 | 2026年11月30日 罗马 vs 蒙扎 赛事回放 | 01:00 | 4-0 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/2030318/778704655001834830294239559.m3u8
+#EXTINF:-1 tvg-id="4628-3" tvg-name="意甲 | 2026年11月30日 罗马 vs 蒙扎 赛事回放 | 01:00 | 4-0 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030318-2951386c085f4e24b225f1dfcd5c897c.jpg" group-title="赛事回放",意甲 | 2026年11月30日 罗马 vs 蒙扎 赛事回放 | 01:00 | 4-0 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/2030318/4c73fb1a5001834830344143756.m3u8
+#EXTINF:-1 tvg-id="4624-1" tvg-name="英超 | 2026年11月30日 阿森纳 vs 曼城 赛事回放 | 00:30 | 2-2 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934798-47ef01d0046046b79a42001d8e8a913f.jpg" group-title="赛事回放",英超 | 2026年11月30日 阿森纳 vs 曼城 赛事回放 | 00:30 | 2-2 - 标清回放
+https://www.rtmpcdn.com/vodplay/1934798/7e00ee7f5001834830331355679.m3u8
+#EXTINF:-1 tvg-id="4624-2" tvg-name="英超 | 2026年11月30日 阿森纳 vs 曼城 赛事回放 | 00:30 | 2-2 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934798-be70e73465804e5e9bbb08fe04001a93.jpg" group-title="赛事回放",英超 | 2026年11月30日 阿森纳 vs 曼城 赛事回放 | 00:30 | 2-2 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1934798/9a3318a15001834830291675356.m3u8
+#EXTINF:-1 tvg-id="4624-3" tvg-name="英超 | 2026年11月30日 阿森纳 vs 曼城 赛事回放 | 00:30 | 2-2 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934798-ef0cc484daf34738aee80e9b00398768.jpg" group-title="赛事回放",英超 | 2026年11月30日 阿森纳 vs 曼城 赛事回放 | 00:30 | 2-2 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1934798/907163365001834830291214635.m3u8
+#EXTINF:-1 tvg-id="4626-1" tvg-name="德甲 | 2026年11月30日 霍芬海姆 vs 奥格斯堡 赛事回放 | 00:30 | 0-4 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1984016-107203df0d9f476dac175c5ab92d2762.jpg" group-title="赛事回放",德甲 | 2026年11月30日 霍芬海姆 vs 奥格斯堡 赛事回放 | 00:30 | 0-4 - 标清回放
+https://www.rtmpcdn.com/vodplay/1984016/37acb8d95001834830330607278.m3u8
+#EXTINF:-1 tvg-id="4626-2" tvg-name="德甲 | 2026年11月30日 霍芬海姆 vs 奥格斯堡 赛事回放 | 00:30 | 0-4 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1984016-341b2afccdf34842a6cc09b925f10066.jpg" group-title="赛事回放",德甲 | 2026年11月30日 霍芬海姆 vs 奥格斯堡 赛事回放 | 00:30 | 0-4 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1984016/a099d5de5001834830311120100.m3u8
+#EXTINF:-1 tvg-id="4626-3" tvg-name="德甲 | 2026年11月30日 霍芬海姆 vs 奥格斯堡 赛事回放 | 00:30 | 0-4 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1984016-122f1a7bd40c44daabbaff2ab8b56c47.jpg" group-title="赛事回放",德甲 | 2026年11月30日 霍芬海姆 vs 奥格斯堡 赛事回放 | 00:30 | 0-4 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1984016/2af8cda45001834830293298509.m3u8
+#EXTINF:-1 tvg-id="4623-1" tvg-name="法甲 | 2026年11月30日 图卢兹 vs 雷恩 赛事回放 | 00:15 | 3-2 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982799-13deb67dcd924ee684a79b9e0b07df97.jpg" group-title="赛事回放",法甲 | 2026年11月30日 图卢兹 vs 雷恩 赛事回放 | 00:15 | 3-2 - 标清回放
+https://www.rtmpcdn.com/vodplay/1982799/2897308a5001834830340804011.m3u8
+#EXTINF:-1 tvg-id="4623-2" tvg-name="法甲 | 2026年11月30日 图卢兹 vs 雷恩 赛事回放 | 00:15 | 3-2 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982799-733d2238954947afb8604f202bf8d419.jpg" group-title="赛事回放",法甲 | 2026年11月30日 图卢兹 vs 雷恩 赛事回放 | 00:15 | 3-2 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1982799/21ab78d05001834830340517133.m3u8
+#EXTINF:-1 tvg-id="4623-3" tvg-name="法甲 | 2026年11月30日 图卢兹 vs 雷恩 赛事回放 | 00:15 | 3-2 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982799-edf1266df3d547cb9d34ddb0f91b098a.jpg" group-title="赛事回放",法甲 | 2026年11月30日 图卢兹 vs 雷恩 赛事回放 | 00:15 | 3-2 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1982799/32ff95a15001834830286804574.m3u8
+#EXTINF:-1 tvg-id="4563-1" tvg-name="西甲 | 2026年11月29日 拉科鲁尼亚 vs 巴萨 赛事回放 | 23:15 | 1-5 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939544-9cd8f6f711f14446a87fa4c0f35dbfa6.jpg" group-title="赛事回放",西甲 | 2026年11月29日 拉科鲁尼亚 vs 巴萨 赛事回放 | 23:15 | 1-5 - 标清回放
+https://www.rtmpcdn.com/vodplay/1939544/bb2c77fe5001834830335745950.m3u8
+#EXTINF:-1 tvg-id="4563-2" tvg-name="西甲 | 2026年11月29日 拉科鲁尼亚 vs 巴萨 赛事回放 | 23:15 | 1-5 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939544-1f41da69332e43f683c1ad716458718f.jpg" group-title="赛事回放",西甲 | 2026年11月29日 拉科鲁尼亚 vs 巴萨 赛事回放 | 23:15 | 1-5 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1939544/478c6d025001834830283627791.m3u8
+#EXTINF:-1 tvg-id="4563-3" tvg-name="西甲 | 2026年11月29日 拉科鲁尼亚 vs 巴萨 赛事回放 | 23:15 | 1-5 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939544-97c72fae96ba4feda49ae6cb4c5204a6.jpg" group-title="赛事回放",西甲 | 2026年11月29日 拉科鲁尼亚 vs 巴萨 赛事回放 | 23:15 | 1-5 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1939544/ad75d5195001834830335185542.m3u8
+#EXTINF:-1 tvg-id="4555-1" tvg-name="德甲 | 2026年11月29日 弗赖堡 vs RB莱比锡 赛事回放 | 22:30 | 2-2 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1984015-268b4187812b4d76b2a82a2d7b9b8f4a.jpg" group-title="赛事回放",德甲 | 2026年11月29日 弗赖堡 vs RB莱比锡 赛事回放 | 22:30 | 2-2 - 标清回放
+https://www.rtmpcdn.com/vodplay/1984015/1b159efb5001834830319921553.m3u8
+#EXTINF:-1 tvg-id="4555-2" tvg-name="德甲 | 2026年11月29日 弗赖堡 vs RB莱比锡 赛事回放 | 22:30 | 2-2 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1984015-81b1417073204fbf888b4a6876c16370.jpg" group-title="赛事回放",德甲 | 2026年11月29日 弗赖堡 vs RB莱比锡 赛事回放 | 22:30 | 2-2 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1984015/7dcba36a5001834830331327011.m3u8
+#EXTINF:-1 tvg-id="4555-3" tvg-name="德甲 | 2026年11月29日 弗赖堡 vs RB莱比锡 赛事回放 | 22:30 | 2-2 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1984015-7adcec4f34484981a4d96b307d2ffb75.jpg" group-title="赛事回放",德甲 | 2026年11月29日 弗赖堡 vs RB莱比锡 赛事回放 | 22:30 | 2-2 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1984015/808a3b7c5001834830331481946.m3u8
+#EXTINF:-1 tvg-id="4554-1" tvg-name="英超 | 2026年11月29日 富勒姆 vs 伯恩茅斯 赛事回放 | 22:05 | 1-2 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934797-fdd62b5fba1c4d6e88f51f44df3b7ae6.jpg" group-title="赛事回放",英超 | 2026年11月29日 富勒姆 vs 伯恩茅斯 赛事回放 | 22:05 | 1-2 - 标清回放
+https://www.rtmpcdn.com/vodplay/1934797/c523e6fd5001834830318576145.m3u8
+#EXTINF:-1 tvg-id="4554-2" tvg-name="英超 | 2026年11月29日 富勒姆 vs 伯恩茅斯 赛事回放 | 22:05 | 1-2 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934797-e6037171cba14621b2202750dc33967c.jpg" group-title="赛事回放",英超 | 2026年11月29日 富勒姆 vs 伯恩茅斯 赛事回放 | 22:05 | 1-2 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1934797/6eb0466f5001834830222524018.m3u8
+#EXTINF:-1 tvg-id="4554-3" tvg-name="英超 | 2026年11月29日 富勒姆 vs 伯恩茅斯 赛事回放 | 22:05 | 1-2 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934797-db18e6b1ab264c2bb27203ae62fc5af7.jpg" group-title="赛事回放",英超 | 2026年11月29日 富勒姆 vs 伯恩茅斯 赛事回放 | 22:05 | 1-2 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1934797/890e5a235001834830165159577.m3u8
+#EXTINF:-1 tvg-id="4551-1" tvg-name="英超 | 2026年11月29日 布莱顿 vs 纽卡斯尔联 赛事回放 | 22:05 | 0-1 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934794-5573ce9dc11e475ca3c99f45a1ffe73d.jpg" group-title="赛事回放",英超 | 2026年11月29日 布莱顿 vs 纽卡斯尔联 赛事回放 | 22:05 | 0-1 - 标清回放
+https://www.rtmpcdn.com/vodplay/1934794/0517a60a5001834830329837399.m3u8
+#EXTINF:-1 tvg-id="4551-2" tvg-name="英超 | 2026年11月29日 布莱顿 vs 纽卡斯尔联 赛事回放 | 22:05 | 0-1 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934794-e3bd966e31d346deb618571fa5b01a3e.jpg" group-title="赛事回放",英超 | 2026年11月29日 布莱顿 vs 纽卡斯尔联 赛事回放 | 22:05 | 0-1 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1934794/cc1269415001834830318868316.m3u8
+#EXTINF:-1 tvg-id="4551-3" tvg-name="英超 | 2026年11月29日 布莱顿 vs 纽卡斯尔联 赛事回放 | 22:05 | 0-1 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934794-9a64c2972a544ce581174e065d1f5844.jpg" group-title="赛事回放",英超 | 2026年11月29日 布莱顿 vs 纽卡斯尔联 赛事回放 | 22:05 | 0-1 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1934794/b88b14cf5001834830328899379.m3u8
+#EXTINF:-1 tvg-id="4552-1" tvg-name="英超 | 2026年11月29日 水晶宫 vs 赫尔城 赛事回放 | 22:05 | 2-3 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934795-4fa68ee545a743a89a1cdf0420e5a5d0.jpg" group-title="赛事回放",英超 | 2026年11月29日 水晶宫 vs 赫尔城 赛事回放 | 22:05 | 2-3 - 标清回放
+https://www.rtmpcdn.com/vodplay/1934795/1d5b037b5001834830279109091.m3u8
+#EXTINF:-1 tvg-id="4552-2" tvg-name="英超 | 2026年11月29日 水晶宫 vs 赫尔城 赛事回放 | 22:05 | 2-3 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934795-e4bd83856eb14a9e870ea64927037b77.jpg" group-title="赛事回放",英超 | 2026年11月29日 水晶宫 vs 赫尔城 赛事回放 | 22:05 | 2-3 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1934795/7a6ba1155001834830317664104.m3u8
+#EXTINF:-1 tvg-id="4552-3" tvg-name="英超 | 2026年11月29日 水晶宫 vs 赫尔城 赛事回放 | 22:05 | 2-3 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934795-aa979405d4df418796dad0ef37897f33.jpg" group-title="赛事回放",英超 | 2026年11月29日 水晶宫 vs 赫尔城 赛事回放 | 22:05 | 2-3 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1934795/0045e5755001834830329611631.m3u8
+#EXTINF:-1 tvg-id="4553-1" tvg-name="英超 | 2026年11月29日 桑德兰 vs 热刺 赛事回放 | 22:05 | 0-2 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934796-42d69666f97e4c1282545003348bfbcd.jpg" group-title="赛事回放",英超 | 2026年11月29日 桑德兰 vs 热刺 赛事回放 | 22:05 | 0-2 - 标清回放
+https://www.rtmpcdn.com/vodplay/1934796/0ab102985001834830319214267.m3u8
+#EXTINF:-1 tvg-id="4553-2" tvg-name="英超 | 2026年11月29日 桑德兰 vs 热刺 赛事回放 | 22:05 | 0-2 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934796-2c14a84c31894a389446aaae1bcce80f.jpg" group-title="赛事回放",英超 | 2026年11月29日 桑德兰 vs 热刺 赛事回放 | 22:05 | 0-2 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1934796/123f171a5001834830319590433.m3u8
+#EXTINF:-1 tvg-id="4553-3" tvg-name="英超 | 2026年11月29日 桑德兰 vs 热刺 赛事回放 | 22:05 | 0-2 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934796-64a4eb3d3fa74b92a7cca5be664bdd9f.jpg" group-title="赛事回放",英超 | 2026年11月29日 桑德兰 vs 热刺 赛事回放 | 22:05 | 0-2 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1934796/c731cf855001834830318638397.m3u8
+#EXTINF:-1 tvg-id="4548-1" tvg-name="法甲 | 2026年11月29日 欧塞尔 vs 马赛 赛事回放 | 22:00 | 0-2 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982798-779aaa41df1f4d9f808f8188de4d5454.jpg" group-title="赛事回放",法甲 | 2026年11月29日 欧塞尔 vs 马赛 赛事回放 | 22:00 | 0-2 - 标清回放
+https://www.rtmpcdn.com/vodplay/1982798/42493dc35001834830276633982.m3u8
+#EXTINF:-1 tvg-id="4548-2" tvg-name="法甲 | 2026年11月29日 欧塞尔 vs 马赛 赛事回放 | 22:00 | 0-2 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982798-8cf9e8a09f734f26a0f45808d5f4fe35.jpg" group-title="赛事回放",法甲 | 2026年11月29日 欧塞尔 vs 马赛 赛事回放 | 22:00 | 0-2 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1982798/67d59b105001834830222245424.m3u8
+#EXTINF:-1 tvg-id="4548-3" tvg-name="法甲 | 2026年11月29日 欧塞尔 vs 马赛 赛事回放 | 22:00 | 0-2 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982798-832deea8a2da41b08ffb99c44c412f33.jpg" group-title="赛事回放",法甲 | 2026年11月29日 欧塞尔 vs 马赛 赛事回放 | 22:00 | 0-2 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1982798/b842b6c25001834830328859451.m3u8
+#EXTINF:-1 tvg-id="4550-1" tvg-name="意甲 | 2026年11月29日 萨索洛 vs 那不勒斯 赛事回放 | 22:00 | 0-0 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030317-9b63b1f044f4440c9bc1c592ee8c50d2.jpg" group-title="赛事回放",意甲 | 2026年11月29日 萨索洛 vs 那不勒斯 赛事回放 | 22:00 | 0-0 - 标清回放
+https://www.rtmpcdn.com/vodplay/2030317/ebc6283b5001834830275207249.m3u8
+#EXTINF:-1 tvg-id="4550-2" tvg-name="意甲 | 2026年11月29日 萨索洛 vs 那不勒斯 赛事回放 | 22:00 | 0-0 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030317-026aaa813d2249969714c1740f0a1137.jpg" group-title="赛事回放",意甲 | 2026年11月29日 萨索洛 vs 那不勒斯 赛事回放 | 22:00 | 0-0 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/2030317/afc0bb845001834830274993454.m3u8
+#EXTINF:-1 tvg-id="4550-3" tvg-name="意甲 | 2026年11月29日 萨索洛 vs 那不勒斯 赛事回放 | 22:00 | 0-0 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030317-2d0c4f6df31047fd8a0398c63ee5ff45.jpg" group-title="赛事回放",意甲 | 2026年11月29日 萨索洛 vs 那不勒斯 赛事回放 | 22:00 | 0-0 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/2030317/8af2755e5001834830277481453.m3u8
+#EXTINF:-1 tvg-id="4536-1" tvg-name="西甲 | 2026年11月29日 瓦伦西亚 vs 奥萨苏纳 赛事回放 | 21:00 | 1-1 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939543-e4f9cd60f5b44bf780eb360af485e2d8.jpg" group-title="赛事回放",西甲 | 2026年11月29日 瓦伦西亚 vs 奥萨苏纳 赛事回放 | 21:00 | 1-1 - 标清回放
+https://www.rtmpcdn.com/vodplay/1939543/5dd78e4e5001834830215044063.m3u8
+#EXTINF:-1 tvg-id="4536-2" tvg-name="西甲 | 2026年11月29日 瓦伦西亚 vs 奥萨苏纳 赛事回放 | 21:00 | 1-1 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939543-2806b07219cb422fb68531e78f3bb784.jpg" group-title="赛事回放",西甲 | 2026年11月29日 瓦伦西亚 vs 奥萨苏纳 赛事回放 | 21:00 | 1-1 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1939543/e385aed55001834830322571813.m3u8
+#EXTINF:-1 tvg-id="4536-3" tvg-name="西甲 | 2026年11月29日 瓦伦西亚 vs 奥萨苏纳 赛事回放 | 21:00 | 1-1 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939543-2a819a41e1ba45b4b0718edfa891c288.jpg" group-title="赛事回放",西甲 | 2026年11月29日 瓦伦西亚 vs 奥萨苏纳 赛事回放 | 21:00 | 1-1 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1939543/b0cc7b2b5001834830311805022.m3u8
+#EXTINF:-1 tvg-id="4528-1" tvg-name="英超 | 2026年11月29日 埃弗顿 vs 利物浦 赛事回放 | 20:00 | 1-1 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934793-da9de441123f46b8819cd98b3cd03a59.jpg" group-title="赛事回放",英超 | 2026年11月29日 埃弗顿 vs 利物浦 赛事回放 | 20:00 | 1-1 - 标清回放
+https://www.rtmpcdn.com/vodplay/1934793/950405e15001834830307942388.m3u8
+#EXTINF:-1 tvg-id="4528-2" tvg-name="英超 | 2026年11月29日 埃弗顿 vs 利物浦 赛事回放 | 20:00 | 1-1 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934793-4cec271e765a4c6aaed663ef0fa90d97.jpg" group-title="赛事回放",英超 | 2026年11月29日 埃弗顿 vs 利物浦 赛事回放 | 20:00 | 1-1 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1934793/1315bcd65001834830153841911.m3u8
+#EXTINF:-1 tvg-id="4528-3" tvg-name="英超 | 2026年11月29日 埃弗顿 vs 利物浦 赛事回放 | 20:00 | 1-1 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934793-ef7c114fcd3b4a328b5e3b16176a00aa.jpg" group-title="赛事回放",英超 | 2026年11月29日 埃弗顿 vs 利物浦 赛事回放 | 20:00 | 1-1 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1934793/763a9a145001834830263950240.m3u8
+#EXTINF:-1 tvg-id="4524-1" tvg-name="意甲 | 2026年11月29日 乌迪内斯 vs 佛罗伦萨 赛事回放 | 19:30 | 1-0 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030316-0110da9ab1d348ab8fec6381186f9914.jpg" group-title="赛事回放",意甲 | 2026年11月29日 乌迪内斯 vs 佛罗伦萨 赛事回放 | 19:30 | 1-0 - 标清回放
+https://www.rtmpcdn.com/vodplay/2030316/c747d0f25001834830261050960.m3u8
+#EXTINF:-1 tvg-id="4524-2" tvg-name="意甲 | 2026年11月29日 乌迪内斯 vs 佛罗伦萨 赛事回放 | 19:30 | 1-0 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030316-9774938db23f413b920454bd8bf2b848.jpg" group-title="赛事回放",意甲 | 2026年11月29日 乌迪内斯 vs 佛罗伦萨 赛事回放 | 19:30 | 1-0 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/2030316/bd9e41e55001834830257919186.m3u8
+#EXTINF:-1 tvg-id="4524-3" tvg-name="意甲 | 2026年11月29日 乌迪内斯 vs 佛罗伦萨 赛事回放 | 19:30 | 1-0 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030316-41ba724aebbc41bda1de01e97c666a31.jpg" group-title="赛事回放",意甲 | 2026年11月29日 乌迪内斯 vs 佛罗伦萨 赛事回放 | 19:30 | 1-0 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/2030316/c5e5aa175001834830152812366.m3u8
+#EXTINF:-1 tvg-id="4580-1" tvg-name="中冠 | 2026年11月29日 江苏常晋 vs 浙江俱乐部U20 赛事回放 | 19:00 | 0-0 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/763977-7983b55017b343d585c8b9dd59af47a5.jpg" group-title="赛事回放",中冠 | 2026年11月29日 江苏常晋 vs 浙江俱乐部U20 赛事回放 | 19:00 | 0-0 - 标清回放
+https://www.rtmpcdn.com/vodplay/763977/b24d6e065001834830257466973.m3u8
+#EXTINF:-1 tvg-id="4463-1" tvg-name="NBA | 2026年11月29日 76人 vs 火箭 赛事回放 | 09:30 | 131-93 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32254-faf7d48146bc47c88eb609a37ce79ac7.jpg" group-title="赛事回放",NBA | 2026年11月29日 76人 vs 火箭 赛事回放 | 09:30 | 131-93 - 标清回放
+https://www.rtmpcdn.com/vodplay/32254/a63070b75001834830155564125.m3u8
+#EXTINF:-1 tvg-id="4463-2" tvg-name="NBA | 2026年11月29日 76人 vs 火箭 赛事回放 | 09:30 | 131-93 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32254-8ca176b92e444f6c9f0216906cb7018b.jpg" group-title="赛事回放",NBA | 2026年11月29日 76人 vs 火箭 赛事回放 | 09:30 | 131-93 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32254/6da503465001834830208960978.m3u8
+#EXTINF:-1 tvg-id="4463-3" tvg-name="NBA | 2026年11月29日 76人 vs 火箭 赛事回放 | 09:30 | 131-93 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32254-f5ebc09ebd094e31929a7e360817629f.jpg" group-title="赛事回放",NBA | 2026年11月29日 76人 vs 火箭 赛事回放 | 09:30 | 131-93 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32254/60ba525c5001834830256275354.m3u8
+#EXTINF:-1 tvg-id="4460-1" tvg-name="NBA | 2026年11月29日 雷霆 vs 雄鹿 赛事回放 | 09:00 | 119-111 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32253-3d2b557c2a714442b5d8dc7bf6349016.jpg" group-title="赛事回放",NBA | 2026年11月29日 雷霆 vs 雄鹿 赛事回放 | 09:00 | 119-111 - 标清回放
+https://www.rtmpcdn.com/vodplay/32253/c45e1ffc5001834830254164809.m3u8
+#EXTINF:-1 tvg-id="4460-2" tvg-name="NBA | 2026年11月29日 雷霆 vs 雄鹿 赛事回放 | 09:00 | 119-111 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32253-41c3d6ba56a449eca845cf28c29d95bb.jpg" group-title="赛事回放",NBA | 2026年11月29日 雷霆 vs 雄鹿 赛事回放 | 09:00 | 119-111 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32253/0b9f1a9e5001834830207059486.m3u8
+#EXTINF:-1 tvg-id="4460-3" tvg-name="NBA | 2026年11月29日 雷霆 vs 雄鹿 赛事回放 | 09:00 | 119-111 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32253-f1a22b067d174e32b1322537cb9f8fe7.jpg" group-title="赛事回放",NBA | 2026年11月29日 雷霆 vs 雄鹿 赛事回放 | 09:00 | 119-111 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32253/ae6672fa5001834830091505719.m3u8
+#EXTINF:-1 tvg-id="4459-1" tvg-name="NBA | 2026年11月29日 步行者 vs 公牛 赛事回放 | 09:00 | 108-107 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32252-8844eac969714f5495231e18f7493245.jpg" group-title="赛事回放",NBA | 2026年11月29日 步行者 vs 公牛 赛事回放 | 09:00 | 108-107 - 标清回放
+https://www.rtmpcdn.com/vodplay/32252/d4557fd85001834830254810447.m3u8
+#EXTINF:-1 tvg-id="4459-2" tvg-name="NBA | 2026年11月29日 步行者 vs 公牛 赛事回放 | 09:00 | 108-107 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32252-b1d3aacea39841b8b46430dcce302281.jpg" group-title="赛事回放",NBA | 2026年11月29日 步行者 vs 公牛 赛事回放 | 09:00 | 108-107 - 标清回放
+https://www.rtmpcdn.com/vodplay/32252/bb7cb1c05001834830257844490.m3u8
+#EXTINF:-1 tvg-id="4459-3" tvg-name="NBA | 2026年11月29日 步行者 vs 公牛 赛事回放 | 09:00 | 108-107 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32252-b386a0da5a0f49ff87b3e1a4a8c26a76.jpg" group-title="赛事回放",NBA | 2026年11月29日 步行者 vs 公牛 赛事回放 | 09:00 | 108-107 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32252/16fd49985001834830207513818.m3u8
+#EXTINF:-1 tvg-id="4459-4" tvg-name="NBA | 2026年11月29日 步行者 vs 公牛 赛事回放 | 09:00 | 108-107 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32252-b153c8ee3a83466990b201d006a9d575.jpg" group-title="赛事回放",NBA | 2026年11月29日 步行者 vs 公牛 赛事回放 | 09:00 | 108-107 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32252/8a2f28235001834830253980838.m3u8
+#EXTINF:-1 tvg-id="4454-1" tvg-name="NBA | 2026年11月29日 篮网 vs 黄蜂 赛事回放 | 07:00 | 116-118 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32251-ddfc47d92178452e8ad98fca0c908203.jpg" group-title="赛事回放",NBA | 2026年11月29日 篮网 vs 黄蜂 赛事回放 | 07:00 | 116-118 - 标清回放
+https://www.rtmpcdn.com/vodplay/32251/e15d9f375001834830244552156.m3u8
+#EXTINF:-1 tvg-id="4454-2" tvg-name="NBA | 2026年11月29日 篮网 vs 黄蜂 赛事回放 | 07:00 | 116-118 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32251-3286332dde60421a9a696931c5e40f6f.jpg" group-title="赛事回放",NBA | 2026年11月29日 篮网 vs 黄蜂 赛事回放 | 07:00 | 116-118 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32251/f59fcf475001834830197733695.m3u8
+#EXTINF:-1 tvg-id="4454-3" tvg-name="NBA | 2026年11月29日 篮网 vs 黄蜂 赛事回放 | 07:00 | 116-118 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32251-d8220d11f72540449e3e5a62b6128c70.jpg" group-title="赛事回放",NBA | 2026年11月29日 篮网 vs 黄蜂 赛事回放 | 07:00 | 116-118 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32251/1d94019a5001834830238087315.m3u8
+#EXTINF:-1 tvg-id="4452-1" tvg-name="NBA | 2026年11月29日 魔术 vs 奇才 赛事回放 | 06:00 | 91-116 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32250-bdfe8495e3f948fe9caaf8b1d92377f6.jpg" group-title="赛事回放",NBA | 2026年11月29日 魔术 vs 奇才 赛事回放 | 06:00 | 91-116 - 标清回放
+https://www.rtmpcdn.com/vodplay/32250/f13f03f55001834830241173167.m3u8
+#EXTINF:-1 tvg-id="4452-2" tvg-name="NBA | 2026年11月29日 魔术 vs 奇才 赛事回放 | 06:00 | 91-116 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32250-1a9e9bda841743869466855896b55e55.jpg" group-title="赛事回放",NBA | 2026年11月29日 魔术 vs 奇才 赛事回放 | 06:00 | 91-116 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/32250/a6144fb65001834830233491641.m3u8
+#EXTINF:-1 tvg-id="4452-3" tvg-name="NBA | 2026年11月29日 魔术 vs 奇才 赛事回放 | 06:00 | 91-116 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/32250-0ea94f46fbd047cc8aa835346523304d.jpg" group-title="赛事回放",NBA | 2026年11月29日 魔术 vs 奇才 赛事回放 | 06:00 | 91-116 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/32250/4db6f5755001834830201701687.m3u8
+#EXTINF:-1 tvg-id="4447-1" tvg-name="西甲 | 2026年11月29日 皇马 vs 阿拉维斯 赛事回放 | 04:00 | 1-2 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939542-b2e7e1e25da5429790403d7704169127.jpg" group-title="赛事回放",西甲 | 2026年11月29日 皇马 vs 阿拉维斯 赛事回放 | 04:00 | 1-2 - 标清回放
+https://www.rtmpcdn.com/vodplay/1939542/071b836e5001834830187644999.m3u8
+#EXTINF:-1 tvg-id="4447-2" tvg-name="西甲 | 2026年11月29日 皇马 vs 阿拉维斯 赛事回放 | 04:00 | 1-2 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939542-f85f41760a154aa59bede8959a3b32bb.jpg" group-title="赛事回放",西甲 | 2026年11月29日 皇马 vs 阿拉维斯 赛事回放 | 04:00 | 1-2 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1939542/a514d1bb5001834830226648343.m3u8
+#EXTINF:-1 tvg-id="4441-1" tvg-name="法甲 | 2026年11月29日 勒阿弗尔 vs 斯特拉斯堡 赛事回放 | 03:45 | 1-3 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982794-14bb82fb5885415abea5a67f558a8b4c.jpg" group-title="赛事回放",法甲 | 2026年11月29日 勒阿弗尔 vs 斯特拉斯堡 赛事回放 | 03:45 | 1-3 - 标清回放
+https://www.rtmpcdn.com/vodplay/1982794/f14e525a5001834830197580610.m3u8
+#EXTINF:-1 tvg-id="4441-2" tvg-name="法甲 | 2026年11月29日 勒阿弗尔 vs 斯特拉斯堡 赛事回放 | 03:45 | 1-3 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982794-6965319eb01545f7906b631d140a7fc1.jpg" group-title="赛事回放",法甲 | 2026年11月29日 勒阿弗尔 vs 斯特拉斯堡 赛事回放 | 03:45 | 1-3 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1982794/06d2a46e5001834830231201565.m3u8
+#EXTINF:-1 tvg-id="4441-3" tvg-name="法甲 | 2026年11月29日 勒阿弗尔 vs 斯特拉斯堡 赛事回放 | 03:45 | 1-3 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982794-96b9e70e582f4396a7a15b9db42baeb3.jpg" group-title="赛事回放",法甲 | 2026年11月29日 勒阿弗尔 vs 斯特拉斯堡 赛事回放 | 03:45 | 1-3 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1982794/f14e5b225001834830197580834.m3u8
+#EXTINF:-1 tvg-id="4442-1" tvg-name="法甲 | 2026年11月29日 勒芒 vs 里尔 赛事回放 | 03:45 | 2-1 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982795-8cdc7aae47ae44ed86f1dd60ec1a2731.jpg" group-title="赛事回放",法甲 | 2026年11月29日 勒芒 vs 里尔 赛事回放 | 03:45 | 2-1 - 标清回放
+https://www.rtmpcdn.com/vodplay/1982795/06d2142a5001834830231200490.m3u8
+#EXTINF:-1 tvg-id="4442-2" tvg-name="法甲 | 2026年11月29日 勒芒 vs 里尔 赛事回放 | 03:45 | 2-1 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982795-67acede664be4fe48e4649bd92985983.jpg" group-title="赛事回放",法甲 | 2026年11月29日 勒芒 vs 里尔 赛事回放 | 03:45 | 2-1 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1982795/16fdef015001834830184267538.m3u8
+#EXTINF:-1 tvg-id="4442-3" tvg-name="法甲 | 2026年11月29日 勒芒 vs 里尔 赛事回放 | 03:45 | 2-1 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982795-cb66d4b84119437eaa83486ffe20eb7d.jpg" group-title="赛事回放",法甲 | 2026年11月29日 勒芒 vs 里尔 赛事回放 | 03:45 | 2-1 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1982795/05230db45001834830231196360.m3u8
+#EXTINF:-1 tvg-id="4443-1" tvg-name="法甲 | 2026年11月29日 尼斯 vs 特鲁瓦 赛事回放 | 03:45 | 4-1 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982796-fd3371bf1dd044bca9fb89063b84d13b.jpg" group-title="赛事回放",法甲 | 2026年11月29日 尼斯 vs 特鲁瓦 赛事回放 | 03:45 | 4-1 - 标清回放
+https://www.rtmpcdn.com/vodplay/1982796/06d323c55001834830231202240.m3u8
+#EXTINF:-1 tvg-id="4443-2" tvg-name="法甲 | 2026年11月29日 尼斯 vs 特鲁瓦 赛事回放 | 03:45 | 4-1 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982796-2ce10ce4df0b4462a6f363d26a6c836f.jpg" group-title="赛事回放",法甲 | 2026年11月29日 尼斯 vs 特鲁瓦 赛事回放 | 03:45 | 4-1 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1982796/75d597175001834830222847063.m3u8
+#EXTINF:-1 tvg-id="4443-3" tvg-name="法甲 | 2026年11月29日 尼斯 vs 特鲁瓦 赛事回放 | 03:45 | 4-1 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982796-4909a60c62af48d0b117a365f99948f4.jpg" group-title="赛事回放",法甲 | 2026年11月29日 尼斯 vs 特鲁瓦 赛事回放 | 03:45 | 4-1 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1982796/224c23425001834830184715487.m3u8
+#EXTINF:-1 tvg-id="4444-1" tvg-name="法甲 | 2026年11月29日 巴黎圣日耳曼 vs 洛里昂 赛事回放 | 03:45 | 2-0 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982797-dc63021ef4194a47bfc00b0a5e39075a.jpg" group-title="赛事回放",法甲 | 2026年11月29日 巴黎圣日耳曼 vs 洛里昂 赛事回放 | 03:45 | 2-0 - 标清回放
+https://www.rtmpcdn.com/vodplay/1982797/fd6715d75001834830224083681.m3u8
+#EXTINF:-1 tvg-id="4444-2" tvg-name="法甲 | 2026年11月29日 巴黎圣日耳曼 vs 洛里昂 赛事回放 | 03:45 | 2-0 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982797-8f5a8ae7a57343be8b69e6a955045224.jpg" group-title="赛事回放",法甲 | 2026年11月29日 巴黎圣日耳曼 vs 洛里昂 赛事回放 | 03:45 | 2-0 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1982797/4d70b90b5001834830076104310.m3u8
+#EXTINF:-1 tvg-id="4444-3" tvg-name="法甲 | 2026年11月29日 巴黎圣日耳曼 vs 洛里昂 赛事回放 | 03:45 | 2-0 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982797-c892389c392142c896a142c477560b0e.jpg" group-title="赛事回放",法甲 | 2026年11月29日 巴黎圣日耳曼 vs 洛里昂 赛事回放 | 03:45 | 2-0 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1982797/6594c4d65001834830222159615.m3u8
+#EXTINF:-1 tvg-id="4445-1" tvg-name="意甲 | 2026年11月29日 国米 vs 热那亚 赛事回放 | 03:45 | 4-0 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030315-30d2167ce37c426ca2a45fa2e02299c8.jpg" group-title="赛事回放",意甲 | 2026年11月29日 国米 vs 热那亚 赛事回放 | 03:45 | 4-0 - 标清回放
+https://www.rtmpcdn.com/vodplay/2030315/c16b3a485001834830186988371.m3u8
+#EXTINF:-1 tvg-id="4445-2" tvg-name="意甲 | 2026年11月29日 国米 vs 热那亚 赛事回放 | 03:45 | 4-0 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030315-7a102c4cffde41e6b636065b3c582442.jpg" group-title="赛事回放",意甲 | 2026年11月29日 国米 vs 热那亚 赛事回放 | 03:45 | 4-0 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/2030315/0ba1381c5001834830231421998.m3u8
+#EXTINF:-1 tvg-id="4445-3" tvg-name="意甲 | 2026年11月29日 国米 vs 热那亚 赛事回放 | 03:45 | 4-0 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030315-df43d820889e4cadbacfa145d18a6aef.jpg" group-title="赛事回放",意甲 | 2026年11月29日 国米 vs 热那亚 赛事回放 | 03:45 | 4-0 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/2030315/ca27e8245001834830183287684.m3u8
+#EXTINF:-1 tvg-id="4426-1" tvg-name="西甲 | 2026年11月29日 埃尔切 vs 马竞 赛事回放 | 01:30 | 2-3 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939541-be7eb3f2f8974110a0d9350d6a07338e.jpg" group-title="赛事回放",西甲 | 2026年11月29日 埃尔切 vs 马竞 赛事回放 | 01:30 | 2-3 - 标清回放
+https://www.rtmpcdn.com/vodplay/1939541/1acb6af55001834830221239157.m3u8
+#EXTINF:-1 tvg-id="4426-2" tvg-name="西甲 | 2026年11月29日 埃尔切 vs 马竞 赛事回放 | 01:30 | 2-3 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939541-9bf8ee4113dd4a26b2f0c21719c30a39.jpg" group-title="赛事回放",西甲 | 2026年11月29日 埃尔切 vs 马竞 赛事回放 | 01:30 | 2-3 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1939541/9e72dbd65001834830189505131.m3u8
+#EXTINF:-1 tvg-id="4426-3" tvg-name="西甲 | 2026年11月29日 埃尔切 vs 马竞 赛事回放 | 01:30 | 2-3 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939541-b0ca5b93b58c45acb8e8c06adb1e5a46.jpg" group-title="赛事回放",西甲 | 2026年11月29日 埃尔切 vs 马竞 赛事回放 | 01:30 | 2-3 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1939541/3a9ee3535001834830211797300.m3u8
+#EXTINF:-1 tvg-id="4427-1" tvg-name="德甲 | 2026年11月29日 斯图加特 vs 法兰克福 赛事回放 | 01:30 | 2-2 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1984014-8d9911a2472a4a0fa24109aaf7ff4d07.jpg" group-title="赛事回放",德甲 | 2026年11月29日 斯图加特 vs 法兰克福 赛事回放 | 01:30 | 2-2 - 标清回放
+https://www.rtmpcdn.com/vodplay/1984014/9787b0175001834830189219220.m3u8
+#EXTINF:-1 tvg-id="4427-2" tvg-name="德甲 | 2026年11月29日 斯图加特 vs 法兰克福 赛事回放 | 01:30 | 2-2 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1984014-89e49de3e3f943419ade3ae217cb36f4.jpg" group-title="赛事回放",德甲 | 2026年11月29日 斯图加特 vs 法兰克福 赛事回放 | 01:30 | 2-2 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1984014/18a9d1ea5001834830221164230.m3u8
+#EXTINF:-1 tvg-id="4427-3" tvg-name="德甲 | 2026年11月29日 斯图加特 vs 法兰克福 赛事回放 | 01:30 | 2-2 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1984014-694a3d72535444399bc21c7a84224bad.jpg" group-title="赛事回放",德甲 | 2026年11月29日 斯图加特 vs 法兰克福 赛事回放 | 01:30 | 2-2 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1984014/18a842105001834830221161734.m3u8
+#EXTINF:-1 tvg-id="4425-1" tvg-name="英超 | 2026年11月29日 伊普斯维奇 vs 阿斯顿维拉 赛事回放 | 01:30 | 2-2 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934792-8efa013ac3b74ee589d09c94666bec22.jpg" group-title="赛事回放",英超 | 2026年11月29日 伊普斯维奇 vs 阿斯顿维拉 赛事回放 | 01:30 | 2-2 - 标清回放
+https://www.rtmpcdn.com/vodplay/1934792/d0fba9615001834830064564568.m3u8
+#EXTINF:-1 tvg-id="4425-2" tvg-name="英超 | 2026年11月29日 伊普斯维奇 vs 阿斯顿维拉 赛事回放 | 01:30 | 2-2 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934792-0253ca30e8d24655ac4049c6d8aac7fc.jpg" group-title="赛事回放",英超 | 2026年11月29日 伊普斯维奇 vs 阿斯顿维拉 赛事回放 | 01:30 | 2-2 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1934792/1ac95ad15001834830221235904.m3u8
+#EXTINF:-1 tvg-id="4425-3" tvg-name="英超 | 2026年11月29日 伊普斯维奇 vs 阿斯顿维拉 赛事回放 | 01:30 | 2-2 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934792-424964bafccb4dc28bb77ec99654606c.jpg" group-title="赛事回放",英超 | 2026年11月29日 伊普斯维奇 vs 阿斯顿维拉 赛事回放 | 01:30 | 2-2 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1934792/d8ce9a1a5001834830173026486.m3u8
+#EXTINF:-1 tvg-id="4421-1" tvg-name="意甲 | 2026年11月29日 都灵 vs 拉齐奥 赛事回放 | 01:00 | 1-2 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030314-be38f10288144252894af21c5782ee14.jpg" group-title="赛事回放",意甲 | 2026年11月29日 都灵 vs 拉齐奥 赛事回放 | 01:00 | 1-2 - 标清回放
+https://www.rtmpcdn.com/vodplay/2030314/c8e8660f5001834830169697695.m3u8
+#EXTINF:-1 tvg-id="4421-2" tvg-name="意甲 | 2026年11月29日 都灵 vs 拉齐奥 赛事回放 | 01:00 | 1-2 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030314-0687641e352f45cf85b0ed33fd7a49ac.jpg" group-title="赛事回放",意甲 | 2026年11月29日 都灵 vs 拉齐奥 赛事回放 | 01:00 | 1-2 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/2030314/81c122425001834830063479718.m3u8
+#EXTINF:-1 tvg-id="4421-3" tvg-name="意甲 | 2026年11月29日 都灵 vs 拉齐奥 赛事回放 | 01:00 | 1-2 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/2030314-01c80b8cf8ca4a538ff140b1b14bfdb2.jpg" group-title="赛事回放",意甲 | 2026年11月29日 都灵 vs 拉齐奥 赛事回放 | 01:00 | 1-2 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/2030314/57ccd3465001834830218899480.m3u8
+#EXTINF:-1 tvg-id="4416-1" tvg-name="法甲 | 2026年11月29日 昂热 vs 朗斯 赛事回放 | 00:15 | 2-5 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982793-f05a62dcffb9432389d16bb8ecf00bd3.jpg" group-title="赛事回放",法甲 | 2026年11月29日 昂热 vs 朗斯 赛事回放 | 00:15 | 2-5 - 标清回放
+https://www.rtmpcdn.com/vodplay/1982793/2be1b8195001834830204381198.m3u8
+#EXTINF:-1 tvg-id="4416-2" tvg-name="法甲 | 2026年11月29日 昂热 vs 朗斯 赛事回放 | 00:15 | 2-5 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982793-a3a327ad538747db916f4b6da129ecde.jpg" group-title="赛事回放",法甲 | 2026年11月29日 昂热 vs 朗斯 赛事回放 | 00:15 | 2-5 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1982793/722981605001834830185890138.m3u8
+#EXTINF:-1 tvg-id="4416-3" tvg-name="法甲 | 2026年11月29日 昂热 vs 朗斯 赛事回放 | 00:15 | 2-5 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1982793-b5fb894291de471ea331cd892d6bc265.jpg" group-title="赛事回放",法甲 | 2026年11月29日 昂热 vs 朗斯 赛事回放 | 00:15 | 2-5 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1982793/78709bf55001834830205323944.m3u8
+#EXTINF:-1 tvg-id="4373-1" tvg-name="西甲 | 2026年11月28日 马拉加 vs 毕尔巴鄂 赛事回放 | 23:15 | 3-4 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939540-c437fa82b2324060a50916433b51557b.jpg" group-title="赛事回放",西甲 | 2026年11月28日 马拉加 vs 毕尔巴鄂 赛事回放 | 23:15 | 3-4 - 标清回放
+https://www.rtmpcdn.com/vodplay/1939540/9202112a5001834830158798834.m3u8
+#EXTINF:-1 tvg-id="4373-2" tvg-name="西甲 | 2026年11月28日 马拉加 vs 毕尔巴鄂 赛事回放 | 23:15 | 3-4 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939540-170ef0be59bd4511aa37c179a84a0611.jpg" group-title="赛事回放",西甲 | 2026年11月28日 马拉加 vs 毕尔巴鄂 赛事回放 | 23:15 | 3-4 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1939540/056895b45001834830200904097.m3u8
+#EXTINF:-1 tvg-id="4373-3" tvg-name="西甲 | 2026年11月28日 马拉加 vs 毕尔巴鄂 赛事回放 | 23:15 | 3-4 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1939540-dd67f21bf7444e8b957c242406c350a4.jpg" group-title="赛事回放",西甲 | 2026年11月28日 马拉加 vs 毕尔巴鄂 赛事回放 | 23:15 | 3-4 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1939540/2b73babf5001834830181071699.m3u8
+#EXTINF:-1 tvg-id="4340-1" tvg-name="英超 | 2026年11月28日 利兹联 vs 考文垂 赛事回放 | 23:00 | 3-0 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934790-b6293eeadf894443ba24d4b6099976fa.jpg" group-title="赛事回放",英超 | 2026年11月28日 利兹联 vs 考文垂 赛事回放 | 23:00 | 3-0 - 标清回放
+https://www.rtmpcdn.com/vodplay/1934790/f6b87ff65001834830051252873.m3u8
+#EXTINF:-1 tvg-id="4340-2" tvg-name="英超 | 2026年11月28日 利兹联 vs 考文垂 赛事回放 | 23:00 | 3-0 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934790-31c1cfd95d504534870bd22144613e76.jpg" group-title="赛事回放",英超 | 2026年11月28日 利兹联 vs 考文垂 赛事回放 | 23:00 | 3-0 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1934790/d75693555001834830159402209.m3u8
+#EXTINF:-1 tvg-id="4340-3" tvg-name="英超 | 2026年11月28日 利兹联 vs 考文垂 赛事回放 | 23:00 | 3-0 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934790-2906026398194563a0caefce2de7bb5f.jpg" group-title="赛事回放",英超 | 2026年11月28日 利兹联 vs 考文垂 赛事回放 | 23:00 | 3-0 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1934790/a5a26ebc5001834830209063757.m3u8
+#EXTINF:-1 tvg-id="4341-1" tvg-name="英超 | 2026年11月28日 曼联 vs 布伦特福德 赛事回放 | 23:00 | 0-4 - 标清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934791-b3ec77afd92e4f588aa0735bf995e379.jpg" group-title="赛事回放",英超 | 2026年11月28日 曼联 vs 布伦特福德 赛事回放 | 23:00 | 0-4 - 标清回放
+https://www.rtmpcdn.com/vodplay/1934791/971984445001834830046769483.m3u8
+#EXTINF:-1 tvg-id="4341-2" tvg-name="英超 | 2026年11月28日 曼联 vs 布伦特福德 赛事回放 | 23:00 | 0-4 - 中文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934791-0f5cf148b3a744f8b98c31dc4961edf5.jpg" group-title="赛事回放",英超 | 2026年11月28日 曼联 vs 布伦特福德 赛事回放 | 23:00 | 0-4 - 中文高清回放
+https://www.rtmpcdn.com/vodplay/1934791/ea4f503c5001834830197281164.m3u8
+#EXTINF:-1 tvg-id="4341-3" tvg-name="英超 | 2026年11月28日 曼联 vs 布伦特福德 赛事回放 | 23:00 | 0-4 - 英文高清回放" tvg-logo="https://www.rtmpcdn.com/uploads/images/replay-thumbnails/1934791-f303e082364347c09c4006c715194f87.jpg" group-title="赛事回放",英超 | 2026年11月28日 曼联 vs 布伦特福德 赛事回放 | 23:00 | 0-4 - 英文高清回放
+https://www.rtmpcdn.com/vodplay/1934791/f6b97eab5001834830051254230.m3u8
+#EXTINF:-1 tvg-id="778899" tvg-name="魔术 vs 76人 - 苏菲" tvg-logo="https://file.r8b3j.com/sport/team_logos/202611301004186b0cd9a20a47d.png" group-title="NBA 魔术VS76人回放",魔术 vs 76人 - 苏菲
+https://tv-ttk-pull.7vuaq.com/live/01tiyu_stream_778899_396.m3u8?txSecret=5e37b7c56866b4ef849a61018b18f84c&txTime=6B0D3ED4
+#EXTINF:-1 tvg-id="996633" tvg-name="火箭 vs 76人 - 红豆吖" tvg-logo="https://file.r8b3j.com/sport/team_logos/202611301159376b0cf4a9c02fe.png" group-title="NBA回放",火箭 vs 76人 - 红豆吖
+https://tv-ttk-pull.7vuaq.com/live/01tiyu_stream_996633_41.m3u8?txSecret=4bbefc1534968ef94e7233e09e9b63c0&txTime=6B0D3ED4
+#EXTINF:-1 tvg-id="666665" tvg-name="火箭 vs 76 人 - 小骚包" tvg-logo="https://file.r8b3j.com/sport/team_logos/202611301317206b0d06e0ad1ee.png" group-title="NBA回放",火箭 vs 76 人 - 小骚包
+https://tv-ttk-pull.7vuaq.com/live/01tiyu_stream_666665_27.m3u8?txSecret=d2dd4fa3389332e310dfcf1970e8e4d8&txTime=6B0D3ED4
